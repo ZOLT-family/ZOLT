@@ -1,1806 +1,60 @@
 {
- "head": 133216069,
- "from": 132312069,
- "to": 133176069,
- "ethLaunches": 255,
- "sweptTotal": 2,
+ "head": 134117670,
+ "from": 133213670,
+ "to": 134077670,
+ "ethLaunches": 277,
+ "sweptTotal": 5,
  "sampleEvery": 1,
  "method": "sum of CurveBuy quoteIn minus fee and tax, minus CurveSell quoteOut, per curve, at 120 s and 600 s after launch; ETH-paired launches; every swept launch in the window plus one in N of the rest",
  "rows": [
   {
-   "token": "0x76bce6c5c57d747220865904d9a69a1851fe3ebf",
-   "launchBlock": 132312451,
+   "token": "0x5f1637c4ad068f4ac79c20935f882f63bab9f85a",
+   "launchBlock": 133230368,
+   "sweptBlock": 133311014,
+   "secondsToSweep": 8064.6,
+   "trades600": 172,
+   "eth120": 2.0987672580297616,
+   "eth600": 2.0284761302322507
+  },
+  {
+   "token": "0x72b5af75b9b59de9a2cb8884df52904f3ef541b9",
+   "launchBlock": 134001021,
+   "sweptBlock": 134003341,
+   "secondsToSweep": 232,
+   "trades600": 394,
+   "eth120": 2.8343657059814156,
+   "eth600": 4.444071539583716
+  },
+  {
+   "token": "0x798bd1248d330e8ebaedb3d8870837cd59b17ade",
+   "launchBlock": 133218486,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.00873,
+   "eth600": 0.000261899999999999
+  },
+  {
+   "token": "0xb1e4ac285f4c144aa86ff6cc6f6cb5b8a3db1a2a",
+   "launchBlock": 133219382,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.014112510532248775,
+   "eth600": 0.014112510532248775
+  },
+  {
+   "token": "0x564b1e3d9e7491ac6165a65d195207bcb79e1209",
+   "launchBlock": 133220500,
    "sweptBlock": null,
    "secondsToSweep": null,
    "trades600": 3,
-   "eth120": 0.01686873,
-   "eth600": 0.01686873
+   "eth120": 0.029413671477333973,
+   "eth600": 0.029413671477333973
   },
   {
-   "token": "0xef4c621c16ddd34d2b8b2003bfc5ef1785a84096",
-   "launchBlock": 132314747,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 22,
-   "eth120": 0.028626567825523724,
-   "eth600": 0.007452828580197964
-  },
-  {
-   "token": "0xd19cd6c728c107df7696782fb9ce5930d45d242b",
-   "launchBlock": 132317345,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 40,
-   "eth120": 0.019786638690829257,
-   "eth600": 0.013542707419411958
-  },
-  {
-   "token": "0x966bad321176dbad983ec894d2b328af85d11e20",
-   "launchBlock": 132317779,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.0291,
-   "eth600": 0.000942368934872162
-  },
-  {
-   "token": "0x663c35d48ad332967ad5f4ab8304e61875fbd1eb",
-   "launchBlock": 132319048,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.10721285237709391,
-   "eth600": 0.003752449833198285
-  },
-  {
-   "token": "0xc1cebe6fc320d1a1a060d81930f046bdc75a8fe0",
-   "launchBlock": 132322691,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 12,
-   "eth120": 0.005128952688451647,
-   "eth600": 0.005128952688451647
-  },
-  {
-   "token": "0x6e18092f4522a6b376b7ce8df95c10809c9936a5",
-   "launchBlock": 132324173,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 67,
-   "eth120": 0.6014851923969745,
-   "eth600": 0.8562347278797837
-  },
-  {
-   "token": "0x8ff8e2fc84633f86927d33fe744ac63805ab1185",
-   "launchBlock": 132324822,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.097,
-   "eth600": 0.002910000000000002
-  },
-  {
-   "token": "0x27c64a4a103dfc0b6af94a8a26954af2c2570eae",
-   "launchBlock": 132325534,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 11,
-   "eth120": 0.10917101859710045,
-   "eth600": 0.10917101859710045
-  },
-  {
-   "token": "0x7003045a59fae67373f338b0d724a99feb120abc",
-   "launchBlock": 132326432,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.00392,
-   "eth600": 0.003928540088218101
-  },
-  {
-   "token": "0xcdbb5854d06ac44bfa87b71160a54558a01f752d",
-   "launchBlock": 132329279,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.001573348372024603,
-   "eth600": 0.000510513118606577
-  },
-  {
-   "token": "0x42469d984e55a61c3b782923ec24fa8aa1b950c4",
-   "launchBlock": 132332616,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.033775,
-   "eth600": 0.001182124999999999
-  },
-  {
-   "token": "0x5cd720d700342c00dde688a69f4066c5f34afd25",
-   "launchBlock": 132333562,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 58,
-   "eth120": 0.02874540429616356,
-   "eth600": 0.02884291077110295
-  },
-  {
-   "token": "0xe82d9a3d12c7993d31b6f32797fc2e594de657b6",
-   "launchBlock": 132341072,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.024,
-   "eth600": 0.001036992713410217
-  },
-  {
-   "token": "0xd43020d2474648c16835d0085a51b9b9e0454bd9",
-   "launchBlock": 132341601,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 24,
-   "eth120": 0.008348745820539035,
-   "eth600": 0.006608179490127047
-  },
-  {
-   "token": "0x6a1876cf33cf8d8b4cdb84ef2fd457eb42d29f17",
-   "launchBlock": 132343435,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 15,
-   "eth120": 0.30156728,
-   "eth600": 0.04575476642307866
-  },
-  {
-   "token": "0x5b8c1c8fd67dcb165501f94c35557d1c7816cf31",
-   "launchBlock": 132344641,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 42,
-   "eth120": 0.6213222868136891,
-   "eth600": 0.01301598765941018
-  },
-  {
-   "token": "0x6fe48dfaad4cf2ade4376e6289fb1bd6e60f9740",
-   "launchBlock": 132345580,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.01696969696969697,
-   "eth600": 0.000509090909090909
-  },
-  {
-   "token": "0xac659a1a3c32b24bed7549e4054b86bc1299435d",
-   "launchBlock": 132346048,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 13,
-   "eth120": 0.0509048678097818,
-   "eth600": 0.011675049297508427
-  },
-  {
-   "token": "0x3847188ca67ebe3958838d2bbbd483f25c4de13a",
-   "launchBlock": 132347698,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 63,
-   "eth120": 0.6360281065139143,
-   "eth600": 0.015359161669499332
-  },
-  {
-   "token": "0x4f9f62c7897bb08dcbd9274cf56cb667fbe1ee50",
-   "launchBlock": 132348259,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 0,
-   "eth120": 0,
-   "eth600": 0
-  },
-  {
-   "token": "0x79e16c05818a6ffbd30c8ad81e1c6bc33f256ebe",
-   "launchBlock": 132348300,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 18,
-   "eth120": 0.009912719999999996,
-   "eth600": 0.009947801457266797
-  },
-  {
-   "token": "0xa380d55600a9de36a1f2e543b7dacdb4d4403d25",
-   "launchBlock": 132352907,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 27,
-   "eth120": 0.05531335970812777,
-   "eth600": 0.01148600908026682
-  },
-  {
-   "token": "0xfcbb86ad865b9bed690e671437e73f7e336cd241",
-   "launchBlock": 132353065,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 117,
-   "eth120": 0.7120807365481449,
-   "eth600": 0.6655601215797821
-  },
-  {
-   "token": "0xb7034de65cd52210817f1e53ffa8d3b27a47be05",
-   "launchBlock": 132354316,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 77,
-   "eth120": 0.6158478787003887,
-   "eth600": 0.09726076730163409
-  },
-  {
-   "token": "0x4f8ce8bb20de73388afb45555a4601c622ff765b",
-   "launchBlock": 132357655,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 7,
-   "eth120": 0.00120336515316724,
-   "eth600": 0.00137117744226598
-  },
-  {
-   "token": "0x719f7075f3bbfdbc5d1804b2c4d95c6490fcdc0d",
-   "launchBlock": 132360344,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 76,
-   "eth120": 0.5669381760457786,
-   "eth600": 1.368601777902916
-  },
-  {
-   "token": "0x343136e2af174b80f0992c2c5eda8a1fbf765ec4",
-   "launchBlock": 132362361,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.04947,
-   "eth600": 0.001484100000000011
-  },
-  {
-   "token": "0x8253fb5ccc0d7209e5dd86536220c1225c8e9ce6",
-   "launchBlock": 132363507,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 106,
-   "eth120": 0.6248889037014407,
-   "eth600": 1.4168123578516625
-  },
-  {
-   "token": "0x939eae1d88e10009c419716ee23b3b1a7c96c25e",
-   "launchBlock": 132364857,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 149,
-   "eth120": 0.30379217112241,
-   "eth600": 0.9323787263470071
-  },
-  {
-   "token": "0xf8e94872ad842e746aa108f5c17aac2d465dd76f",
-   "launchBlock": 132365620,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 14,
-   "eth120": 0.29338252,
-   "eth600": 0.010651478999999998
-  },
-  {
-   "token": "0xaeb24cdbbcdc79aa31541f46e75a1c6da13f0bff",
-   "launchBlock": 132371303,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 18,
-   "eth120": 0.009426809780839223,
-   "eth600": 0.009426809780839223
-  },
-  {
-   "token": "0x152b00cc9e43dbc8f4f2543a15e8824eb95d313b",
-   "launchBlock": 132372419,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000298548639670666,
-   "eth600": 0.000298548639670666
-  },
-  {
-   "token": "0x4272a806891d15786b9fc897c558d26c73582593",
-   "launchBlock": 132372893,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 20,
-   "eth120": 0.017237955153362874,
-   "eth600": 0.010574318999999995
-  },
-  {
-   "token": "0xbb6e2dcea59835089baa4e77a04a636124e67ed9",
-   "launchBlock": 132375191,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 18,
-   "eth120": 0.008831905059253438,
-   "eth600": 0.008831905059253438
-  },
-  {
-   "token": "0x69af55ebe7f55e95dfe65ca8d7949c8657ae5c09",
-   "launchBlock": 132375465,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 18,
-   "eth120": 0.008804042023901684,
-   "eth600": 0.008804042023901684
-  },
-  {
-   "token": "0x62ba6559d8ee132e4b89e47cb56be502a9f74eb9",
-   "launchBlock": 132376505,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 1,
-   "eth120": 0.004699707147370782,
-   "eth600": 0.004699707147370782
-  },
-  {
-   "token": "0x36ed082344579330da4e4ee6218257cb3f782f74",
-   "launchBlock": 132378073,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 68,
-   "eth120": 0.26801499364099557,
-   "eth600": 0.720780646182693
-  },
-  {
-   "token": "0x438275938942f91489b7303522072bd9e7a0ef90",
-   "launchBlock": 132382528,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 24,
-   "eth120": 0.058435150127567496,
-   "eth600": 0.004391197397220007
-  },
-  {
-   "token": "0x7d4e5239975a3256756ae77cec3666e64c794e78",
-   "launchBlock": 132393608,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 34,
-   "eth120": 0.2217900320951322,
-   "eth600": 0.0404703421702203
-  },
-  {
-   "token": "0xb4374a7acdf4cad7d532b1d3e2de17062fe65339",
-   "launchBlock": 132393709,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.02228661216,
-   "eth600": 0.02228661216
-  },
-  {
-   "token": "0xe5df865d9b75d102a62742b8546c9d2c8c2e0b25",
-   "launchBlock": 132396511,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 17,
-   "eth120": 0.03640079662565648,
-   "eth600": 0.01906740473603264
-  },
-  {
-   "token": "0xaeb05ab6e819a6acec0212a18ea1abec051ee9fc",
-   "launchBlock": 132397582,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 5,
-   "eth120": 0.03525869667311658,
-   "eth600": 0.035822592389819496
-  },
-  {
-   "token": "0x4401e524163006f759fab00ee80883a8556a1bac",
-   "launchBlock": 132402003,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 14,
-   "eth120": 0.2979128259830266,
-   "eth600": 0.2979770477910732
-  },
-  {
-   "token": "0x8cff2ac8cef2e9c960789b8d2ffe5adfc7460d2a",
-   "launchBlock": 132404653,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.003647819999999999,
-   "eth600": 0.003647819999999999
-  },
-  {
-   "token": "0x51a4449b5cdff13661e8711bb11a10bef003d2f4",
-   "launchBlock": 132408043,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 10,
-   "eth120": 0.00368386765064488,
-   "eth600": 0.00368386765064488
-  },
-  {
-   "token": "0xe9085d6510611e684a378e7e8b9ad69f5a7d5875",
-   "launchBlock": 132408271,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.001762907882016781,
-   "eth600": 0.000356280802886407
-  },
-  {
-   "token": "0x57f83d6063ff3b3d6a59d91abcc6cff6305a8581",
-   "launchBlock": 132411686,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000440996034150371,
-   "eth600": 0.000440996034150371
-  },
-  {
-   "token": "0x16235c90774eda68fc65cc0e2a0257233956bd9d",
-   "launchBlock": 132413366,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 10,
-   "eth120": 0.002602313291749831,
-   "eth600": 0.002602313291749831
-  },
-  {
-   "token": "0x6832e53eef2c266998e73d68ebb0c527c221aba1",
-   "launchBlock": 132414411,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 11,
-   "eth120": 0.33886322125,
-   "eth600": 0.02772300927463516
-  },
-  {
-   "token": "0xb83750f52637efe304ca033f2bb1afe7f41e63f1",
-   "launchBlock": 132415380,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 14,
-   "eth120": 0.00593850423798187,
-   "eth600": 0.00593850423798187
-  },
-  {
-   "token": "0x57ccbbb03bb0a2fd462d1c64f1b5472f606d4ac7",
-   "launchBlock": 132416608,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000444514895979146,
-   "eth600": 0.000444514895979146
-  },
-  {
-   "token": "0xb7f5c1ba1ef95b4a26114f908e752adef3f90888",
-   "launchBlock": 132422029,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 10,
-   "eth120": 0.3066461,
-   "eth600": 0.009199382999999997
-  },
-  {
-   "token": "0x3d9519adac766b93a8312026e10ab82e86ad1540",
-   "launchBlock": 132423750,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 62,
-   "eth120": 0.6091330182206183,
-   "eth600": 1.144531460121639
-  },
-  {
-   "token": "0xf60e79cec8b385a0a44012444f1bbd78ef0f830a",
-   "launchBlock": 132428367,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 16,
-   "eth120": 0.06049047705047681,
-   "eth600": 0.012509001638841251
-  },
-  {
-   "token": "0x1c891c2a34ed26b7d0f5270472223433bd09c2fd",
-   "launchBlock": 132429919,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 9,
-   "eth120": 0.002038672539568668,
-   "eth600": 0.000597166219858646
-  },
-  {
-   "token": "0xcfc6388bc973beaabeb7540f5be972346e6f73b9",
-   "launchBlock": 132432747,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 16,
-   "eth120": 0.008650652583780265,
-   "eth600": 0.008650652583780265
-  },
-  {
-   "token": "0x7f0918c64e70630624c4222db7dcf3292cc212aa",
-   "launchBlock": 132433497,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 15,
-   "eth120": 0.01598365646101707,
-   "eth600": 0.00863885745673855
-  },
-  {
-   "token": "0xdb5eb53a2beefa8f864355e95b5572df91b1e3cd",
-   "launchBlock": 132434348,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 56,
-   "eth120": 0.4467211577381315,
-   "eth600": 0.013946946238842958
-  },
-  {
-   "token": "0x59121f7090a5bef8f0e03bb4279c32130ffe17ee",
-   "launchBlock": 132439033,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 75,
-   "eth120": 0.4562296488293094,
-   "eth600": 0.790199802811323
-  },
-  {
-   "token": "0x3d8c683fd8b0c53722347d43f5e8806517980cdb",
-   "launchBlock": 132445763,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 7,
-   "eth120": 0.207591000813,
-   "eth600": 0.207354406163577
-  },
-  {
-   "token": "0xaa006d76b4825039c739a32cefd02c1aec1041a4",
-   "launchBlock": 132449704,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 61,
-   "eth120": 0.7458001195078098,
-   "eth600": 0.8316651057760913
-  },
-  {
-   "token": "0x08d387f32ddfeae44a0abc37829f8e9f7bf5da68",
-   "launchBlock": 132451109,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 18,
-   "eth120": 0.2175322,
-   "eth600": 0.16438890123037597
-  },
-  {
-   "token": "0xf076c96fdab291f67babbc0cdc2ca0eff171b5d8",
-   "launchBlock": 132455087,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 8,
-   "eth120": 0.001264128927949386,
-   "eth600": 0.000376497519463643
-  },
-  {
-   "token": "0x099c4f2e2206801e13c8f9d6e8c41a802c3f1ceb",
-   "launchBlock": 132472250,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 93,
-   "eth120": 0.5384706424713532,
-   "eth600": 0.11125509881623354
-  },
-  {
-   "token": "0x968416f87e76449274152a3b372ed524e2b2c782",
-   "launchBlock": 132478037,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 7,
-   "eth120": 0.003465,
-   "eth600": 0.00003465
-  },
-  {
-   "token": "0x08795877d8c02dd4382122617a5fb0beab52bbff",
-   "launchBlock": 132479124,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 37,
-   "eth120": 0.033845735015066825,
-   "eth600": 0.3200214236382558
-  },
-  {
-   "token": "0x144342d34f623fdce6e389989fb6a779572bffc0",
-   "launchBlock": 132481632,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 22,
-   "eth120": 0.000718755297647216,
-   "eth600": 0.052273172483085
-  },
-  {
-   "token": "0xc0a8aa7d857e6015096ca4e1acdc5fc5519c1a58",
-   "launchBlock": 132484941,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 15,
-   "eth120": 0.004220248638177776,
-   "eth600": 0.001449867201319016
-  },
-  {
-   "token": "0x7235b362b8ad8f7a6b28bc8581cba246fa2c5c49",
-   "launchBlock": 132486152,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 61,
-   "eth120": 0.6210303507091197,
-   "eth600": 0.863700195290585
-  },
-  {
-   "token": "0x7d861b3644d9637a4f1687c5e4e25e368cffd0c8",
-   "launchBlock": 132486865,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 8,
-   "eth120": 0.001233420750380117,
-   "eth600": 0.001233420750380117
-  },
-  {
-   "token": "0x600ad6c40261f4b93cda7c3b40e1e6df33341850",
-   "launchBlock": 132488280,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.00041365305398408,
-   "eth600": 0.00041365305398408
-  },
-  {
-   "token": "0x157a1b4ea9d475e3ad6e8f92eb945ca34d5d5cd4",
-   "launchBlock": 132489754,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 18,
-   "eth120": 0.002942346888916958,
-   "eth600": 0.000051051888916957
-  },
-  {
-   "token": "0x8c63443cc2a574756f1a9b91b75bd98daed9d8ca",
-   "launchBlock": 132490470,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000452995149854424,
-   "eth600": 0.000452995149854424
-  },
-  {
-   "token": "0xea63f44d27b02e6d3b8b1f32604849a3fafb7e60",
-   "launchBlock": 132501055,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 1,
-   "eth120": 5.34e-7,
-   "eth600": 5.34e-7
-  },
-  {
-   "token": "0x21e654d70a023d0a314e0dcdd7864d79e4af83b9",
-   "launchBlock": 132504965,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 0,
-   "eth120": 0,
-   "eth600": 0
-  },
-  {
-   "token": "0x4be6e6c4ed39232b53492065e8c8c7eaa668749d",
-   "launchBlock": 132507051,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 106,
-   "eth120": 1.2795886889720947,
-   "eth600": 2.0499126594120094
-  },
-  {
-   "token": "0x3d3ad8f15cc12e24ab1042e761378a24a08980fc",
-   "launchBlock": 132514305,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 3,
-   "eth120": 0.0291,
-   "eth600": 0.0751566767
-  },
-  {
-   "token": "0xa80ee8fa72084fc6da1571b9abd09da3b4f11614",
-   "launchBlock": 132524523,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 33,
-   "eth120": 0.2551147275833085,
-   "eth600": 0.0660922480669557
-  },
-  {
-   "token": "0x86251ccf7b11399c9dcb91976674db67c329d80c",
-   "launchBlock": 132528137,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 31,
-   "eth120": 0.0247654158757048,
-   "eth600": 0.016604470819929027
-  },
-  {
-   "token": "0x246ab4d8457b3c440322f979f306363c80cfd1fc",
-   "launchBlock": 132530144,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 1,
-   "eth120": 0.02134,
-   "eth600": 0.02134
-  },
-  {
-   "token": "0xfcec227a979b759295bfca30a6f235333e58c821",
-   "launchBlock": 132536613,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 68,
-   "eth120": 0.7577628486945263,
-   "eth600": 0.6741598309002221
-  },
-  {
-   "token": "0x256c6d383f1af849fd54baa3dcb9c4491c9a4ae3",
-   "launchBlock": 132565486,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 51,
-   "eth120": 0.6299022000549916,
-   "eth600": 0.4556029165097112
-  },
-  {
-   "token": "0x79dc8ed3c0e952e96e94587eaa94a9c55434e815",
-   "launchBlock": 132572667,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 24,
-   "eth120": 0.018821931444997733,
-   "eth600": 0.011409231044477844
-  },
-  {
-   "token": "0xfe63300dbff9fe5b2632fbf27723b85e43407c65",
-   "launchBlock": 132573955,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 73,
-   "eth120": 0.6386806065182007,
-   "eth600": 0.8436445639962009
-  },
-  {
-   "token": "0x998a0bd7142588a6a29c4ac12cab674b59dd28ab",
-   "launchBlock": 132574424,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.001060599296988075,
-   "eth600": 0.000257633978909639
-  },
-  {
-   "token": "0x293549dcfec00ad6cc77681941da35b7400a9d76",
-   "launchBlock": 132577613,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000033803924443247,
-   "eth600": 0.000033803924443247
-  },
-  {
-   "token": "0xddd31b149bd1c9159131a9e9816c52aaa3e7c749",
-   "launchBlock": 132578048,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.000015634312338222,
-   "eth600": 0.000015634312338222
-  },
-  {
-   "token": "0x91764a9db80152ecca5a8fad9a7f2a350e0338d3",
-   "launchBlock": 132578203,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 74,
-   "eth120": 0.3557843792783231,
-   "eth600": 0.012652806270541647
-  },
-  {
-   "token": "0xfe3dea2857cc19c70cb354a94d650eade08016af",
-   "launchBlock": 132586810,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000616333862036152,
-   "eth600": 0.000616333862036152
-  },
-  {
-   "token": "0xf10bf5c33beee3e0a1befdfdb69adcc1dd6627bb",
-   "launchBlock": 132589201,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 22,
-   "eth120": 0.05580690911422061,
-   "eth600": 0.05535880838056106
-  },
-  {
-   "token": "0x7486a8c1a173cb14981d3d649073d4bb52e58249",
-   "launchBlock": 132591003,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 7,
-   "eth120": 0.006826386847278165,
-   "eth600": 0.006826386847278165
-  },
-  {
-   "token": "0xfbec3117a3697b143b683a83ce4561246b2068d9",
-   "launchBlock": 132592296,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 10,
-   "eth120": 0.0924257835209695,
-   "eth600": 0.09176074955438805
-  },
-  {
-   "token": "0x8edc08ea01c0fdadcc53c48ef2aaa0168a883df6",
-   "launchBlock": 132594285,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 54,
-   "eth120": 0.028899591752088193,
-   "eth600": 0.4268498365760499
-  },
-  {
-   "token": "0x8f10abe215a6d74cb2b35cc78fde0c41987daad0",
-   "launchBlock": 132601529,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 47,
-   "eth120": 0.05458939642109462,
-   "eth600": 0.05274273714122336
-  },
-  {
-   "token": "0x8ffea465fecb01aa45ec183450acc7366f5a44ff",
-   "launchBlock": 132603639,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 28,
-   "eth120": 0.05188531916539437,
-   "eth600": 0.007336864254296308
-  },
-  {
-   "token": "0xf7e50c9d4d32e1461a67722eecffba3a37554667",
-   "launchBlock": 132604483,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 28,
-   "eth120": 0.007354936988509125,
-   "eth600": 0.007354936988509125
-  },
-  {
-   "token": "0x1e16733afa9f907fe1ffa1b77fabed60163a129c",
-   "launchBlock": 132604566,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.01261,
-   "eth600": 0.000378299999999999
-  },
-  {
-   "token": "0xdca8a17c3bf304e40ae29591f6a4ab873301daca",
-   "launchBlock": 132604596,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 21,
-   "eth120": 0.19174248414696665,
-   "eth600": 0.19174248414696665
-  },
-  {
-   "token": "0xbfe0d4f60ecea50366bb91a016b4a45d8275fc93",
-   "launchBlock": 132605231,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 12,
-   "eth120": 0.08887546766530016,
-   "eth600": 0.05161888541374562
-  },
-  {
-   "token": "0xe51ddc6f79737dbdbce70bf139ceb3f82665ecec",
-   "launchBlock": 132605891,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 77,
-   "eth120": 0.012387836247279852,
-   "eth600": 0.010822831142673135
-  },
-  {
-   "token": "0x79d1c8629a059c2499cff1649d2ef42c12c3ff97",
-   "launchBlock": 132608057,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 17,
-   "eth120": 0.06968371835914065,
-   "eth600": 0.06968371835914065
-  },
-  {
-   "token": "0x7ef407c26d05b717ddcbb452e74d2f796486cd0e",
-   "launchBlock": 132609342,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 27,
-   "eth120": 0.005364251318953261,
-   "eth600": 0.004753086161322211
-  },
-  {
-   "token": "0xf5becabb75d3e42c4a1ef70a7671f141c5cf7b42",
-   "launchBlock": 132610156,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 63,
-   "eth120": 0.01119253825531339,
-   "eth600": 0.01119253825531339
-  },
-  {
-   "token": "0x46d8ea5f5bece576a182c28ff49c0e9df64f2a30",
-   "launchBlock": 132613652,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 94,
-   "eth120": 0.5083911006615184,
-   "eth600": 0.04182615789353769
-  },
-  {
-   "token": "0x587e4d366d9ae770b2bdec072cd6a6557d8c4f7b",
-   "launchBlock": 132616010,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 84,
-   "eth120": 0.2765986497206759,
-   "eth600": 0.5357387062748089
-  },
-  {
-   "token": "0x3875e13f96ebd6b69ec969411436271b8c224a2e",
-   "launchBlock": 132622571,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 13,
-   "eth120": 0.08485984345954753,
-   "eth600": 0.0499060729825803
-  },
-  {
-   "token": "0x6f279038868fa56572b8f20c2d7861230937aada",
-   "launchBlock": 132623773,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 21,
-   "eth120": 0.003900312751460845,
-   "eth600": 0.003900312751460845
-  },
-  {
-   "token": "0xf534bf7a089a6595401231c8af9ecb533416991a",
-   "launchBlock": 132632131,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 13,
-   "eth120": 0.0132258858370985,
-   "eth600": 0.010155934206150992
-  },
-  {
-   "token": "0xf5a0ec502d8fc0efe5fdd9f5c61737276088d2e1",
-   "launchBlock": 132632919,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 24,
-   "eth120": 0.009567973945472456,
-   "eth600": 0.009567973945472456
-  },
-  {
-   "token": "0xac02189c39f20b040dabc55079a6766c9afbd63b",
-   "launchBlock": 132633447,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 8,
-   "eth120": 0.000570960583801563,
-   "eth600": 0.000570960583801563
-  },
-  {
-   "token": "0x809ed065cde6acde0f2530f6de379f0834492ecf",
-   "launchBlock": 132634015,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 30,
-   "eth120": 0.011647976446037892,
-   "eth600": 0.011515732224181964
-  },
-  {
-   "token": "0xc64331053dc91cb824661ed2445d0f964e4ca455",
-   "launchBlock": 132637734,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000475975902411243,
-   "eth600": 0.000475975902411243
-  },
-  {
-   "token": "0xcbdcf006646be448ec86b8e0ee3519153de4f564",
-   "launchBlock": 132640262,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 68,
-   "eth120": 0.47836698327106003,
-   "eth600": 0.49534496243226334
-  },
-  {
-   "token": "0xea37be0d05c0aa3831e54c04d5a89131324635c2",
-   "launchBlock": 132642582,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 15,
-   "eth120": 0.005589939485551559,
-   "eth600": 0.003002702900000002
-  },
-  {
-   "token": "0xea1e3174c68d6c4530c4cf7956eb520f4b3995cf",
-   "launchBlock": 132644731,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 102,
-   "eth120": 0.5320399053669199,
-   "eth600": 0.02672779324040758
-  },
-  {
-   "token": "0x697b815fdf28c2c9d543cb8f8255847fb3a1cafa",
-   "launchBlock": 132647847,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 91,
-   "eth120": 0.3663915879692641,
-   "eth600": 0.5285976150410002
-  },
-  {
-   "token": "0x41454736991bbd1dd8351cbb9f22939bc540a1ed",
-   "launchBlock": 132649250,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 32,
-   "eth120": 0.5391778469693251,
-   "eth600": 0.019075332576748476
-  },
-  {
-   "token": "0x36f3eb8a8b89ba004205e4e4444ea0802cbe193a",
-   "launchBlock": 132654561,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 14,
-   "eth120": 0.008972612240841255,
-   "eth600": 0.00938195789226988
-  },
-  {
-   "token": "0xef6efe2a06ce807537faa758acadf72bde42f06a",
-   "launchBlock": 132661625,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 8,
-   "eth120": 0.009075708203437014,
-   "eth600": 0.009075708203437014
-  },
-  {
-   "token": "0xe2f75d2f3fe66dff51709ca0d1e776b28e25b2d2",
-   "launchBlock": 132662576,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 63,
-   "eth120": 0.21279254723398314,
-   "eth600": 0.7842936503548796
-  },
-  {
-   "token": "0x565b2815d3a44e501489ebb601a7c0bb3a23c63f",
-   "launchBlock": 132705723,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 19,
-   "eth120": 0.002831563359391781,
-   "eth600": 0.002850053996983627
-  },
-  {
-   "token": "0x9d5ece0e51b237d2f80562970b3d46234768084c",
-   "launchBlock": 132706250,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.000077101486224083,
-   "eth600": 0.000077101486224083
-  },
-  {
-   "token": "0x567fee4c6bf13b0b09f6ce6226a41323ddab9350",
-   "launchBlock": 132707054,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 11,
-   "eth120": 0.02633626893946748,
-   "eth600": 0.00509947654002387
-  },
-  {
-   "token": "0x4dd0d0ee1745cec255494c65a1c195da141f97f5",
-   "launchBlock": 132708840,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 17,
-   "eth120": 0.002294581697866248,
-   "eth600": 0.002308025971480427
-  },
-  {
-   "token": "0x4212e74c483d41175f00c493a5fdcacaaea3b32f",
-   "launchBlock": 132710858,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 17,
-   "eth120": 0.00515349357443213,
-   "eth600": 0.003215003022914984
-  },
-  {
-   "token": "0xb1125cbb0929f8240dd2a2ea30408749e1f132e8",
-   "launchBlock": 132711333,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 31,
-   "eth120": 0.495001088,
-   "eth600": 0.023235324929442504
-  },
-  {
-   "token": "0x2d8cb4a3a8d2bc06240fb442104dfff2daae7a41",
-   "launchBlock": 132712404,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 24,
-   "eth120": 0.02777279086216511,
-   "eth600": 0.004613100397758279
-  },
-  {
-   "token": "0xe9f90daa51233effec9a555c5cd365214b181fc9",
-   "launchBlock": 132713794,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 55,
-   "eth120": 0.2752391723385486,
-   "eth600": 0.024866461623395023
-  },
-  {
-   "token": "0x016cdf91011ed59fbc6561e575fcbec14abd3761",
-   "launchBlock": 132721747,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000349199999999999,
-   "eth600": 0.000440993256730686
-  },
-  {
-   "token": "0xa491c35b8ffbb17607a899eaf4d187f7127ec82c",
-   "launchBlock": 132721895,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.07185291906175033,
-   "eth600": 0.07185291906175033
-  },
-  {
-   "token": "0x3fc91ab13d8f87bb123445087c92f3e6d3af9311",
-   "launchBlock": 132733846,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 9,
-   "eth120": 0.07853709382180687,
-   "eth600": 0.00841827224780219
-  },
-  {
-   "token": "0x57546d3644465033c46bea1f1db683ebc2e19efd",
-   "launchBlock": 132741710,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 8,
-   "eth120": 0.10674591114669729,
-   "eth600": 0.009092336177889989
-  },
-  {
-   "token": "0xd51cd714d60bdf9a9f0cc8587d69a097bce86e7d",
-   "launchBlock": 132743114,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 34,
-   "eth120": 0.021027352235810565,
-   "eth600": 0.0209814631230609
-  },
-  {
-   "token": "0x5347ad561c80bab5a6eefe8b77434a18dae8036d",
-   "launchBlock": 132745768,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 22,
-   "eth120": 0.025213036039105453,
-   "eth600": 0.025213036039105453
-  },
-  {
-   "token": "0xfde9c5dea76d9da8a3c98657c950282c74d230cd",
-   "launchBlock": 132748173,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.001540946403402795,
-   "eth600": 0.001540946403402795
-  },
-  {
-   "token": "0x2eaaabea15d24c76f06fc28f7e24a9375c4cc551",
-   "launchBlock": 132754818,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 12,
-   "eth120": 0.003212758116384995,
-   "eth600": 0.002193164112460279
-  },
-  {
-   "token": "0x59874ecadc3a2a7e0c91dc3f579bc042be27b596",
-   "launchBlock": 132761970,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 1,
-   "eth120": 0.0504504,
-   "eth600": 0.0504504
-  },
-  {
-   "token": "0x70dca20dca47040a59ba039b3dc842f8b69eba99",
-   "launchBlock": 132762531,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 7,
-   "eth120": 0.06318545195458164,
-   "eth600": 0.00841009518664462
-  },
-  {
-   "token": "0x1c0e5ca698b923545be9347923925a9456d36341",
-   "launchBlock": 132763201,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000503257304474348,
-   "eth600": 0.000503257304474348
-  },
-  {
-   "token": "0xe716e35ecc9334bb874ae3c9f9bb6a759c68fbd1",
-   "launchBlock": 132763735,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 37,
-   "eth120": 0.38091618899910173,
-   "eth600": 0.6982188573445635
-  },
-  {
-   "token": "0xb083275db6de469b6992a0ecdb2f16ff78c527d9",
-   "launchBlock": 132782026,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.008244333803987747,
-   "eth600": 0.008244333803987747
-  },
-  {
-   "token": "0x5fc57d3d9387a18d5b8585fbd3c2b86504780c56",
-   "launchBlock": 132794879,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000808979999999999,
-   "eth600": 0.000926245040176523
-  },
-  {
-   "token": "0xb02ee9bacb360d86e07e98d51b98c2c75e84209a",
-   "launchBlock": 132797689,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 79,
-   "eth120": 0.383209870767748,
-   "eth600": 0.7659215006549185
-  },
-  {
-   "token": "0xbe0f14326155b69e6949cef7cd1d1e09645c18a2",
-   "launchBlock": 132803138,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.05276508688850388,
-   "eth600": 0.05276508688850388
-  },
-  {
-   "token": "0x70ad795f5e4bfcb68ff930ec3d0cf70f20be8950",
-   "launchBlock": 132820023,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.026481,
-   "eth600": 0.000794429999999999
-  },
-  {
-   "token": "0xee1caa0071c33ab957b618e155ae78d9a23c1289",
-   "launchBlock": 132837401,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 9,
-   "eth120": 0.08740063950670386,
-   "eth600": 0.008389838268449403
-  },
-  {
-   "token": "0x5ba235eb168a44f0b6bc24621a5da2701ff3e1a5",
-   "launchBlock": 132839169,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.05277560710405061,
-   "eth600": 0.05277560710405061
-  },
-  {
-   "token": "0x8790120349f5b05e0e693ed149e1f5153e0210f3",
-   "launchBlock": 132846677,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 22,
-   "eth120": 0.027599870879384057,
-   "eth600": 0.027599870879384057
-  },
-  {
-   "token": "0x97eac5e312dbee1f9972902fe9afedf75ad6aa68",
-   "launchBlock": 132850215,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 75,
-   "eth120": 0.1555688112111598,
-   "eth600": 0.741857157821262
-  },
-  {
-   "token": "0x522ec431ceefebe63ffee1e801914436efcf662e",
-   "launchBlock": 132870755,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.07747666467191326,
-   "eth600": 0.07747666467191326
-  },
-  {
-   "token": "0xcabdef19ae7147d00adfcd9692c605f2d55fab74",
-   "launchBlock": 132874079,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.021243,
-   "eth600": 0.000637289999999999
-  },
-  {
-   "token": "0xac45714fbb088ce4603ff72ffb214654a7ab6378",
-   "launchBlock": 132876780,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 10,
-   "eth120": 2.1811617898222004,
-   "eth600": 2.1789868282639886
-  },
-  {
-   "token": "0x94b607db6dc2f3e01c6a1f38030c8c0929291237",
-   "launchBlock": 132877883,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 20,
-   "eth120": 0.008945997807482231,
-   "eth600": 0.007371850516330005
-  },
-  {
-   "token": "0xc02e0f144ab59dd1061e0f10ed7d38a99e659d01",
-   "launchBlock": 132881149,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 23,
-   "eth120": 0.004204308969005171,
-   "eth600": 0.002647636812503182
-  },
-  {
-   "token": "0x5a9661cd983eeece3e6c406a5bf81645f0dc10b9",
-   "launchBlock": 132887787,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 29,
-   "eth120": 0.007656643206146614,
-   "eth600": 0.004081234179942843
-  },
-  {
-   "token": "0x615ee5e4b6ac1b92744d0bb26dbed844a29e7224",
-   "launchBlock": 132889439,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 37,
-   "eth120": 0.11290583346822657,
-   "eth600": 0.006579833468226555
-  },
-  {
-   "token": "0x61e7fc71edbf95e697701f549fd0423f069f29e0",
-   "launchBlock": 132899501,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 3,
-   "eth120": 0.06765693056551743,
-   "eth600": 0.11404338056551744
-  },
-  {
-   "token": "0xae10903ae8c55953a90709ff3ee7202e7d95effa",
-   "launchBlock": 132916329,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000081145954378423,
-   "eth600": 0.000130645954378423
-  },
-  {
-   "token": "0x1eeca828e477f600f853f97ec76533f6c0507f06",
-   "launchBlock": 132927976,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 70,
-   "eth120": 0.544065146487317,
-   "eth600": 0.01108043814954036
-  },
-  {
-   "token": "0x8833b17cf473e8337f1c35df81946eb3a8d6cf28",
-   "launchBlock": 132928619,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 11,
-   "eth120": 0.000086274261931187,
-   "eth600": 0.000087254261931186
-  },
-  {
-   "token": "0x0636e209ddd6f87e28298d064990f2756b38eb81",
-   "launchBlock": 132929770,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 3,
-   "eth120": 0.0676434405372711,
-   "eth600": 0.06829076522564563
-  },
-  {
-   "token": "0x63a81c5d6a31c72c0c8eb3f6f1da99c5f9223a14",
-   "launchBlock": 132931238,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.002405378209182257,
-   "eth600": 0.001099871686491522
-  },
-  {
-   "token": "0xdf77cf44bececffe795cc6df6e6210387a60a60d",
-   "launchBlock": 132944388,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 35,
-   "eth120": 0.3339142294020541,
-   "eth600": 0.28425211201491907
-  },
-  {
-   "token": "0x0d28d728f4c068db7c95c8ded85673ec55183f96",
-   "launchBlock": 132971127,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.06756274266831888,
-   "eth600": 0.06756274266831888
-  },
-  {
-   "token": "0x62b608102c3d370831d8cd584a527047682c74d6",
-   "launchBlock": 132992573,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.000095817146977058,
-   "eth600": 0.000095817146977058
-  },
-  {
-   "token": "0x8987d51ef724fdf7298c1b910b0e0cd9fe72b298",
-   "launchBlock": 132994648,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 1,
-   "eth120": 0.01843,
-   "eth600": 0.01843
-  },
-  {
-   "token": "0x0f7a7b87f4ef0249047452efb06dc37c4c254f77",
-   "launchBlock": 133000511,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 49,
-   "eth120": 0.506893497980716,
-   "eth600": 0.24717019177374336
-  },
-  {
-   "token": "0x5c43b52c65c06655f636bb5dba13a09f748edb8b",
-   "launchBlock": 133006281,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 5,
-   "eth120": 0.013332113759227248,
-   "eth600": 0.0121053744
-  },
-  {
-   "token": "0x380fab7298bff0bf551f35e48acfd5654719411c",
-   "launchBlock": 133007601,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.07354266615013179,
-   "eth600": 0.07354266615013179
-  },
-  {
-   "token": "0xefe47b1525d79a87f3c91a743505ea7e9d58b6d7",
-   "launchBlock": 133008319,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000076921562243455,
-   "eth600": 0.000076921562243455
-  },
-  {
-   "token": "0x4023b17c55a87a815e30b619390a8aa6f5023ded",
-   "launchBlock": 133009189,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 44,
-   "eth120": 0.4934212373397085,
-   "eth600": 0.5196446975687948
-  },
-  {
-   "token": "0xf3bbad2d27b00d83223b1907cf6fa0749a4749b9",
-   "launchBlock": 133009370,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 73,
-   "eth120": 0.4424536113216172,
-   "eth600": 1.0197066515874
-  },
-  {
-   "token": "0x7584b8ecacedadbcd726792193219f6340aa7bbf",
-   "launchBlock": 133018219,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 35,
-   "eth120": 0.07325999703344528,
-   "eth600": 0.016923082617331928
-  },
-  {
-   "token": "0xfa013fdbfbb499c1489ab9f94d865b3e1ff801be",
-   "launchBlock": 133019528,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 7,
-   "eth120": 0.04907259751535648,
-   "eth600": 0.04907259751535648
-  },
-  {
-   "token": "0x9abd2a0a60752891ce43207f0afe64b3ea2e5ad1",
-   "launchBlock": 133024019,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.0096,
-   "eth600": 0.000383999999999999
-  },
-  {
-   "token": "0x1de3c930773b34bd252c55821c60b2930d176d7d",
-   "launchBlock": 133027509,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 45,
-   "eth120": 0.0246061628898632,
-   "eth600": 0.0246061628898632
-  },
-  {
-   "token": "0xc05cc1fe84591b94a28e467d5e06224dce32630a",
-   "launchBlock": 133029751,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 55,
-   "eth120": 0.40276664612009977,
-   "eth600": 0.0082137568275393
-  },
-  {
-   "token": "0x198497daa2767f484055acf270b0b764c1d27147",
-   "launchBlock": 133029867,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 21,
-   "eth120": 0.15664655263908964,
-   "eth600": 0.009308565611942437
-  },
-  {
-   "token": "0x400ab789560b5e3969448ff03452fd3f81753a06",
-   "launchBlock": 133032558,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 75,
-   "eth120": 0.7286714340330553,
-   "eth600": 1.0403842447251437
-  },
-  {
-   "token": "0xcf203bb194c3a6332ca3be75231ba35dd179ece9",
-   "launchBlock": 133034534,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 3,
-   "eth120": 0.000972056284456958,
-   "eth600": 0.000972056284456958
-  },
-  {
-   "token": "0x8ce4c2c9176185c4d69743f00ad94f6b18382d4d",
-   "launchBlock": 133035379,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 5,
-   "eth120": 0.002530032110308065,
-   "eth600": 0.002530032110308065
-  },
-  {
-   "token": "0xfc4c55b722611e44897b1daf337028013745a5f8",
-   "launchBlock": 133037249,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 7,
-   "eth120": 0.01093970506734882,
-   "eth600": 0.01093970506734882
-  },
-  {
-   "token": "0x1fdbd343ef21e5eabf144ba3e1bddf474ed6fe97",
-   "launchBlock": 133038819,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 70,
-   "eth120": 0.49997630083845984,
-   "eth600": 0.6839422506542359
-  },
-  {
-   "token": "0x2c3587b60020d69ab846dbb7ea3c397e9c86e1bb",
-   "launchBlock": 133040558,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 126,
-   "eth120": 0.7539595739718454,
-   "eth600": 1.2349616426332009
-  },
-  {
-   "token": "0x9229196b35d3c9ff64eb18a4845ae3151ae9400d",
-   "launchBlock": 133044152,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 19,
-   "eth120": 0.15847001173582237,
-   "eth600": 0.013997692483954103
-  },
-  {
-   "token": "0xd0f1517824bf2596e510babfcff9feebd8417281",
-   "launchBlock": 133044816,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 7,
-   "eth120": 0.000082930503113198,
-   "eth600": 0.000082930503113198
-  },
-  {
-   "token": "0xe6ef22cf625eed359abf98835287a1fddd1a7544",
-   "launchBlock": 133046509,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 5,
-   "eth120": 0.013332113759227248,
-   "eth600": 0.0121053744
-  },
-  {
-   "token": "0x751511da847c5baf31b75794c605db9380b5cfbd",
-   "launchBlock": 133053754,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 114,
-   "eth120": 0.7312309198542695,
-   "eth600": 0.27430068883437186
-  },
-  {
-   "token": "0x434672e343f2a7256060185bea94607678b71e44",
-   "launchBlock": 133065280,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 75,
-   "eth120": 0.5030221298655392,
-   "eth600": 0.4668765012270306
-  },
-  {
-   "token": "0xf0a9418c62a3a05e26d9ab91c9342fcbea2a4094",
-   "launchBlock": 133071271,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 9,
-   "eth120": 0.010968089985050883,
-   "eth600": 0.010968089985050883
-  },
-  {
-   "token": "0xfde7f794d46accb798778051f594aca7beddacb0",
-   "launchBlock": 133071875,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 20,
-   "eth120": 0.019712359537324857,
-   "eth600": 0.007310744399999995
-  },
-  {
-   "token": "0x6d929d57bd876d6cd3df7491dd056e5366e2510c",
-   "launchBlock": 133072503,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 83,
-   "eth120": 1.134401952746632,
-   "eth600": 1.6545959355004831
-  },
-  {
-   "token": "0x928d94290a1b231db7dc6ca0f5fea4db79bd26bd",
-   "launchBlock": 133072841,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 0,
-   "eth120": 0,
-   "eth600": 0
-  },
-  {
-   "token": "0xada0412c1e249de909e72852bfa4478b96ba93bd",
-   "launchBlock": 133077591,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.03395,
-   "eth600": 0.001018499999999999
-  },
-  {
-   "token": "0xf528289faad2bffbd7e311bf1e248b715c22f0e2",
-   "launchBlock": 133078712,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.024,
-   "eth600": 0.000959999999999999
-  },
-  {
-   "token": "0xb8fb4577fd1e1b3c121bb281a8f413cf1f3c4f6b",
-   "launchBlock": 133080385,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 39,
-   "eth120": 0.045357634679186624,
-   "eth600": 0.005827837846835659
-  },
-  {
-   "token": "0x14235256c919ddaff1a601cdf4cd995e49b7303c",
-   "launchBlock": 133080423,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 25,
-   "eth120": 0.364363344,
-   "eth600": 0.11806253399291805
-  },
-  {
-   "token": "0xbaa4a3016933a825fd2a53788b3e7ef3669dab0e",
-   "launchBlock": 133084634,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 1,
-   "eth120": 0.011931,
-   "eth600": 0.011931
-  },
-  {
-   "token": "0x8f646e21cd25934544d33b455503531dc83fa882",
-   "launchBlock": 133084815,
+   "token": "0xd43b59ddb74441dfb65d086ccc3a78596c68a307",
+   "launchBlock": 133223733,
    "sweptBlock": null,
    "secondsToSweep": null,
    "trades600": 2,
@@ -1808,188 +62,1295 @@
    "eth600": 0.000307199999999999
   },
   {
-   "token": "0x662d8ae89c6492d5899ec38b396fa1eb726ef0f2",
-   "launchBlock": 133086412,
+   "token": "0xb9df1d835050854ee7c7c145d2188a3cd8473ee5",
+   "launchBlock": 133223881,
    "sweptBlock": null,
    "secondsToSweep": null,
-   "trades600": 62,
-   "eth120": 0.35241318067623845,
-   "eth600": 0.6935552859522333
+   "trades600": 95,
+   "eth120": 0.5579663003834329,
+   "eth600": 0.3667400589710588
   },
   {
-   "token": "0xd5fe79a2c6904ddf5ee913b73054a703e85f4b89",
-   "launchBlock": 133086599,
+   "token": "0xd0787212b9967b3f16d16795c344c4dce8b66404",
+   "launchBlock": 133226612,
    "sweptBlock": null,
    "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.022195,
-   "eth600": 0.000776824999999999
+   "trades600": 10,
+   "eth120": 0.3025527,
+   "eth600": 0.009076581
   },
   {
-   "token": "0x882cdac8197437e8ae80b3161b32c1662319252a",
-   "launchBlock": 133090302,
+   "token": "0x545433a7e5f978e425847089016c313dffa49179",
+   "launchBlock": 133228737,
    "sweptBlock": null,
    "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.006897500401549046,
-   "eth600": 0.006897500401549046
+   "trades600": 108,
+   "eth120": 0.44673402788460004,
+   "eth600": 0.10426254262918458
   },
   {
-   "token": "0xac67ad3847390b20f39ba9a369f912b02ae2692b",
-   "launchBlock": 133091018,
+   "token": "0x5a9d67216d22ee1d888b3bf080c75a6915683262",
+   "launchBlock": 133237869,
    "sweptBlock": null,
    "secondsToSweep": null,
-   "trades600": 86,
-   "eth120": 0.5618614445426626,
-   "eth600": 0.4401745224357337
+   "trades600": 11,
+   "eth120": 0.295724129490249,
+   "eth600": 0.011928794738595629
   },
   {
-   "token": "0x5faa5a28b869b0e9139e067f94c2e9717cb2b3e9",
-   "launchBlock": 133091507,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.00776,
-   "eth600": 0.000232799999999999
-  },
-  {
-   "token": "0x1288d561b1708d57b8b160e8d3c21056cd860251",
-   "launchBlock": 133097633,
+   "token": "0x9f61adf1f434579bf9f3a822bbe8492c5972fdc9",
+   "launchBlock": 133242794,
    "sweptBlock": null,
    "secondsToSweep": null,
    "trades600": 2,
-   "eth120": 0.00582,
-   "eth600": 0.000174599999999999
+   "eth120": 0.01358,
+   "eth600": 0.000407399999999999
   },
   {
-   "token": "0x309d38beb5bdbb97334bc59c60e1593b8799dd3b",
-   "launchBlock": 133105113,
+   "token": "0x25746d431bc68c25580955b047e8d4add09063ac",
+   "launchBlock": 133243266,
    "sweptBlock": null,
    "secondsToSweep": null,
    "trades600": 20,
-   "eth120": 0.293909355215772,
-   "eth600": 0.05193079198242407
+   "eth120": 0.04045065667582624,
+   "eth600": 0.04022578157582624
   },
   {
-   "token": "0x0140922642df75329b18d3585b46009d7f21184e",
-   "launchBlock": 133109881,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 11,
-   "eth120": 0.011441047288460232,
-   "eth600": 0.011441047288460232
-  },
-  {
-   "token": "0xb2358023a2198e716a3635f0161f7946ba59698d",
-   "launchBlock": 133110585,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000346538029043494,
-   "eth600": 0.000346538029043494
-  },
-  {
-   "token": "0x254a68a345e95328276449fc47f61a84d9f4eea6",
-   "launchBlock": 133110604,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 12,
-   "eth120": 0.011552011605099515,
-   "eth600": 0.011552011605099515
-  },
-  {
-   "token": "0x59636e4af9d1fb5acbd67e6978a028a90aba9219",
-   "launchBlock": 133111315,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 19,
-   "eth120": 0.007861036953673288,
-   "eth600": 0.007861036953673288
-  },
-  {
-   "token": "0x2bc8a91d5d008294396652ff642a2b320b4215cc",
-   "launchBlock": 133112277,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 9,
-   "eth120": 0.004924171336754219,
-   "eth600": 0.004924171336754219
-  },
-  {
-   "token": "0x76c388b08015e79084a7e341c9ab1b1c9b9dafab",
-   "launchBlock": 133112729,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 32,
-   "eth120": 0.15111543296701596,
-   "eth600": 0.010961497087173578
-  },
-  {
-   "token": "0x13d99ea7774a7eeeb08d856fb610f10faf7eddc4",
-   "launchBlock": 133114012,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 15,
-   "eth120": 0.011766682383265194,
-   "eth600": 0.011766682383265194
-  },
-  {
-   "token": "0xabb8e7f62b46e5478f40435059ea1236aa166042",
-   "launchBlock": 133115452,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.012866660813,
-   "eth600": 0.000373133163576999
-  },
-  {
-   "token": "0xc28e8823f7f75a8bbbff13eb9df1b121d8de534a",
-   "launchBlock": 133115759,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.008750847239999998,
-   "eth600": 0.000282747239999999
-  },
-  {
-   "token": "0x7015d94d7a74243c3f6acecf65005ed60ce46ca6",
-   "launchBlock": 133118162,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 46,
-   "eth120": 0.5887610842618167,
-   "eth600": 0.012973121850797624
-  },
-  {
-   "token": "0xb42d4a27be685cf1f47e77dd1a3cfd2e55cb886a",
-   "launchBlock": 133120363,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.017885923683,
-   "eth600": 0.03587789344486961
-  },
-  {
-   "token": "0x0a15092dc106c7aa7d9c09e3543cb4ecb3435b67",
-   "launchBlock": 133120742,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 135,
-   "eth120": 0.03749459578337863,
-   "eth600": 1.7330901700430588
-  },
-  {
-   "token": "0x2110bf242f7b496e069428f64968c933be37875b",
-   "launchBlock": 133120999,
+   "token": "0xc2ad00acd3a78d81ca7d9caa02c8cb5825d91c10",
+   "launchBlock": 133243584,
    "sweptBlock": null,
    "secondsToSweep": null,
    "trades600": 14,
-   "eth120": 0.10170481686211706,
-   "eth600": 0.00437853294073231
+   "eth120": 0.004400850840374629,
+   "eth600": 0.1348440240090191
   },
   {
-   "token": "0xa655574ca785206f84c292866ef8cb740970e900",
-   "launchBlock": 133121609,
+   "token": "0x7d0205022bd051fac0d517b68deee6b27a77d41c",
+   "launchBlock": 133247540,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.002712059251395548,
+   "eth600": 0.000391858777541864
+  },
+  {
+   "token": "0x38a1d5a66b0066782b1163f14df2c8dcc8f8edb9",
+   "launchBlock": 133248201,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 46,
+   "eth120": 0.43319781781265954,
+   "eth600": 0.01766507317953613
+  },
+  {
+   "token": "0xec650fbee6c2d5cb1abf3a744df42e64e5351033",
+   "launchBlock": 133248743,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 99,
+   "eth120": 0.6906085475523898,
+   "eth600": 0.07436770646203995
+  },
+  {
+   "token": "0x687dfe8f61da42f8bbd02fb0742293545dc7a65b",
+   "launchBlock": 133249519,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 5,
+   "eth120": 0.29951466,
+   "eth600": 0.29951466
+  },
+  {
+   "token": "0x4c955746c5ddfb46f9622018dde31f7702cf62b6",
+   "launchBlock": 133249586,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.014775,
+   "eth600": 0.000221624999999999
+  },
+  {
+   "token": "0x877019039f9443eaa8758bdcd378d35ad29f1575",
+   "launchBlock": 133251345,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 94,
+   "eth120": 0.5204724396965468,
+   "eth600": 0.03087042974225953
+  },
+  {
+   "token": "0xcc85121a8815d58d154f900317b3eb477def796f",
+   "launchBlock": 133252973,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 4,
+   "eth120": 0.01475628472632403,
+   "eth600": 0.00023098222632403
+  },
+  {
+   "token": "0x6a479047fd486b8ea6e208d7b3f290791e21e040",
+   "launchBlock": 133256060,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 4,
+   "eth120": 0.04755433777057343,
+   "eth600": 0.004664599999999999
+  },
+  {
+   "token": "0xe295ce05b39588baa0bc68f1325efdd61778e873",
+   "launchBlock": 133256693,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 7,
+   "eth120": 0.0689309667488129,
+   "eth600": 0.0689309667488129
+  },
+  {
+   "token": "0x5ed108e736be114470da7801bf9e046a8b4fdc44",
+   "launchBlock": 133258006,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 22,
+   "eth120": 0.009238627663646772,
+   "eth600": 0.003038456070580521
+  },
+  {
+   "token": "0x2e2dcb6087a5085fddcf44aa0db7814f50b81de4",
+   "launchBlock": 133259075,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 0,
+   "eth120": 0,
+   "eth600": 0
+  },
+  {
+   "token": "0xf5e9fa5611270c3e8f1bfea5c5c63c4162fe0847",
+   "launchBlock": 133259595,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 58,
+   "eth120": 0.14341053257431927,
+   "eth600": 0.6974035727742026
+  },
+  {
+   "token": "0x9a77ec6209c99702657d0613c5b475457deddb19",
+   "launchBlock": 133260326,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 13,
+   "eth120": 0.18847715041846305,
+   "eth600": 0.15821580831664153
+  },
+  {
+   "token": "0x8acbf3e6c513e5b57ebec23615bf4e585d704a30",
+   "launchBlock": 133262057,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.014030674680288936,
+   "eth600": 0.002999966648471097
+  },
+  {
+   "token": "0xa0e2c492c72b49b8d3e364a923a8e12a48f34c1e",
+   "launchBlock": 133263921,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 15,
+   "eth120": 0.022090898906630557,
+   "eth600": 0.02678227414396544
+  },
+  {
+   "token": "0x54773a95688a378e4aa61562bd22630c9e954a21",
+   "launchBlock": 133266733,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 4,
+   "eth120": 0.000118079519106822,
+   "eth600": 0.000118079519106822
+  },
+  {
+   "token": "0xf9c0214d6257ac5c71f1e342ee5e08b239555627",
+   "launchBlock": 133268336,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 4,
+   "eth120": 0.000158608653166451,
+   "eth600": 0.000158608653166451
+  },
+  {
+   "token": "0x7cc08544d1abf89153fe038c15bf08e6a2aaf105",
+   "launchBlock": 133268606,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.002042537574536172,
+   "eth600": 0.002042537574536172
+  },
+  {
+   "token": "0x54f37c04d8f153ac47949ae13494d8009e7bbd41",
+   "launchBlock": 133269740,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.000232799999999999,
+   "eth600": 0.000275539170181376
+  },
+  {
+   "token": "0x8355dec140091ec4a955f5d5a81b8ca077ebbd4d",
+   "launchBlock": 133273101,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 54,
+   "eth120": 0.18071910548421027,
+   "eth600": 0.005464969585301729
+  },
+  {
+   "token": "0xc590979d72b0108c01b9aa626c9e80cef8ce625b",
+   "launchBlock": 133274482,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 21,
+   "eth120": 0.018518622288196188,
+   "eth600": 0.01221143371613498
+  },
+  {
+   "token": "0x4e681df53aab17c87789d868fc156fc599024892",
+   "launchBlock": 133274745,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 4,
+   "eth120": 0.00008420271191404,
+   "eth600": 0.00008420271191404
+  },
+  {
+   "token": "0xc94cb6dccb76bf6d427d58704b2b0986c24c08f9",
+   "launchBlock": 133275041,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.14269962239937398,
+   "eth600": 0.14121253874449385
+  },
+  {
+   "token": "0x2604ddf2949060aff45f172774b12ae4766c8fdb",
+   "launchBlock": 133275574,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 17,
+   "eth120": 0.004447439573732134,
+   "eth600": 0.003671728356270179
+  },
+  {
+   "token": "0xe3618f1881472165f2329af665dea3209664f813",
+   "launchBlock": 133276397,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 29,
+   "eth120": 0.013011146561863482,
+   "eth600": 0.007853636814095026
+  },
+  {
+   "token": "0x59b01842db51d1816c9bb5ea3567a96fb60b0573",
+   "launchBlock": 133276487,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 51,
+   "eth120": 0.12352581022707455,
+   "eth600": 0.010991658924633363
+  },
+  {
+   "token": "0xbbf648ced6d096a278c96095f71ef1ea333546ea",
+   "launchBlock": 133276924,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.0147465,
+   "eth600": 0.000221197499999999
+  },
+  {
+   "token": "0x19a0c14cd35d6e243513f947b1729727f07846d3",
+   "launchBlock": 133277004,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 55,
+   "eth120": 0.05524190051673238,
+   "eth600": 0.05156082429225522
+  },
+  {
+   "token": "0xec78b2a2d28402f51db7763f80d0d1567d9a2b68",
+   "launchBlock": 133277801,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 28,
+   "eth120": 0.032605330466124,
+   "eth600": 0.007350194531431049
+  },
+  {
+   "token": "0x27c2465ef77d00558ccad458290d7bf86d1539e3",
+   "launchBlock": 133277838,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 4,
+   "eth120": 0.000101636483935896,
+   "eth600": 0.000101636483935896
+  },
+  {
+   "token": "0x3cc915d5a0397e4741633c573c588595cf290b05",
+   "launchBlock": 133278495,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.00768,
+   "eth600": 0.000307199999999999
+  },
+  {
+   "token": "0xb105db8e4f9b518d0c0e95c2a29eadf069cbf206",
+   "launchBlock": 133278977,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 106,
+   "eth120": 1.2311100113805384,
+   "eth600": 0.02804077228129269
+  },
+  {
+   "token": "0x07af300f4524b5966b9841b5012b8221f17e8dc8",
+   "launchBlock": 133280656,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 85,
+   "eth120": 0.6261572717854774,
+   "eth600": 0.017314818612054375
+  },
+  {
+   "token": "0x7c39cd28225085abe82054c01627bfd3ff9bac11",
+   "launchBlock": 133281236,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 4,
+   "eth120": 0.012582925557072824,
+   "eth600": 0.000125829255570729
+  },
+  {
+   "token": "0x652a1e011ddc7c9a4a22f0ebbdb78fc602c48ffc",
+   "launchBlock": 133281596,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.000290999999999999,
+   "eth600": 0.00035210378543612
+  },
+  {
+   "token": "0x98e9dc4c3467b67b1f8f8b550a10d1e4b28db7a6",
+   "launchBlock": 133283995,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 65,
+   "eth120": 0.44713657126598394,
+   "eth600": 0.013241609389680753
+  },
+  {
+   "token": "0x79213ace66411686f1039be1036a64e6d449d403",
+   "launchBlock": 133286144,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.00768,
+   "eth600": 0.000307199999999999
+  },
+  {
+   "token": "0x7bc4c9ff649b57037980aa99a3a3fa105df115ad",
+   "launchBlock": 133286280,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 85,
+   "eth120": 0.3482807816399572,
+   "eth600": 0.02310570044991079
+  },
+  {
+   "token": "0xe6eebfffcdafe51b557425342b8612c6dccaab26",
+   "launchBlock": 133286354,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 14,
+   "eth120": 0.005687311427614902,
+   "eth600": 0.005687311427614902
+  },
+  {
+   "token": "0xdf918ec4a28ad861b428fba9d43a74bf76446ba3",
+   "launchBlock": 133287334,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 41,
+   "eth120": 0.02763212025055278,
+   "eth600": 0.018690486951577313
+  },
+  {
+   "token": "0x9eda858530f593922581a35931c97631a9bec619",
+   "launchBlock": 133288804,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 84,
+   "eth120": 0.9026316392658182,
+   "eth600": 0.01901746318065915
+  },
+  {
+   "token": "0x0c65307db95b71a81bfb440960a5d0c6c840c49d",
+   "launchBlock": 133290492,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 17,
+   "eth120": 0.0112012958932196,
+   "eth600": 0.004503896375478413
+  },
+  {
+   "token": "0x9acf0dd9afa5a446b49f76981f72e80d92895183",
+   "launchBlock": 133290843,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.00768,
+   "eth600": 0.000307199999999999
+  },
+  {
+   "token": "0x0cc2aedfffad258d27edfb333b23a894e07249b7",
+   "launchBlock": 133291952,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 30,
+   "eth120": 0.08530589009024699,
+   "eth600": 0.003308042466075001
+  },
+  {
+   "token": "0x5ed63e8868de0f7b2c409e2cff43102833e6df2b",
+   "launchBlock": 133292071,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 122,
+   "eth120": 0.37922976862961266,
+   "eth600": 0.022503790359848813
+  },
+  {
+   "token": "0x6716dd673bb3d07375ce9cd536ccca258e267913",
+   "launchBlock": 133293998,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 32,
+   "eth120": 0.4456863003379769,
+   "eth600": 0.0137139301282171
+  },
+  {
+   "token": "0x54278fc5f17303a1366109503a74c4a671c0a18a",
+   "launchBlock": 133296039,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 89,
+   "eth120": 0.6639976308610759,
+   "eth600": 1.2020068718698813
+  },
+  {
+   "token": "0x961fa9ad11d2d9997314d2a6b6ab6993bd7124d5",
+   "launchBlock": 133296384,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 75,
+   "eth120": 0.4837703028344702,
+   "eth600": 0.376532874787172
+  },
+  {
+   "token": "0xdd464b18c95f9a48ff09aeed8fc4d72a8dfdbf01",
+   "launchBlock": 133296780,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 131,
+   "eth120": 0.8442465899310403,
+   "eth600": 0.04620131628771198
+  },
+  {
+   "token": "0xa3fe14be8e2fc179cc527a40e042a1a68496ad6d",
+   "launchBlock": 133296799,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 51,
+   "eth120": 0.32006894728173496,
+   "eth600": 0.01176497359096125
+  },
+  {
+   "token": "0xf4dd77ec6591375993f3e5fb204a0bcbd05437ff",
+   "launchBlock": 133297486,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 8,
+   "eth120": 0.035068401200449295,
+   "eth600": 0.001402736048017969
+  },
+  {
+   "token": "0x398e7eb2cdedca038c4403d07aaa12e33f29ba43",
+   "launchBlock": 133299423,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 3,
+   "eth120": 0.006428392638599045,
+   "eth600": 0.005470942331926705
+  },
+  {
+   "token": "0xa978fad400afc4d65142bfb74434ddfb49285416",
+   "launchBlock": 133302664,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 19,
+   "eth120": 0.01039505268177085,
+   "eth600": 0.004762687937539346
+  },
+  {
+   "token": "0xc5dfaaf6e79dfaf861974fa064444d4b35191f81",
+   "launchBlock": 133302716,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 160,
+   "eth120": 1.462494661295153,
+   "eth600": 1.7650751697188387
+  },
+  {
+   "token": "0x43dadec194db1619a32d28120446aa82a0cb88bf",
+   "launchBlock": 133304431,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.00768,
+   "eth600": 0.000307199999999999
+  },
+  {
+   "token": "0x45f9f394125ab12256c115d3915b77938e2d1a3d",
+   "launchBlock": 133305829,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 11,
+   "eth120": 0.15075007210341065,
+   "eth600": 0.030688614459551167
+  },
+  {
+   "token": "0x764769c2b5936631a74847d8a0a0ca63fc7fa408",
+   "launchBlock": 133307881,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 36,
+   "eth120": 0.07191938805187637,
+   "eth600": 0.010602355196249589
+  },
+  {
+   "token": "0x89316f1fe731b7fff44a249849d4fadd4544eb54",
+   "launchBlock": 133309014,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.00768,
+   "eth600": 0.000307199999999999
+  },
+  {
+   "token": "0xa52f143419110053fddd720c7d9122d0800d5cca",
+   "launchBlock": 133310630,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 154,
+   "eth120": 0.8419602924382372,
+   "eth600": 0.11879773710172523
+  },
+  {
+   "token": "0x6bbcf1eca60490cf6db742686ec2cd6ecca8eef6",
+   "launchBlock": 133311421,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 67,
+   "eth120": 0.31995272423991317,
+   "eth600": 0.0093036831867209
+  },
+  {
+   "token": "0xb17ad59f1119fca3181b510ca69f80c477f49716",
+   "launchBlock": 133312889,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 24,
+   "eth120": 0.01863844611204015,
+   "eth600": 0.004016243221643505
+  },
+  {
+   "token": "0x64a760514f86a10219472165be8579b590d4a2a9",
+   "launchBlock": 133313337,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 18,
+   "eth120": 0.00853603648225043,
+   "eth600": 0.007709117697674661
+  },
+  {
+   "token": "0x16b715384f64ad0292aa3388160997e3759f5c9b",
+   "launchBlock": 133313897,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 22,
+   "eth120": 0.007520215751033986,
+   "eth600": 0.007189094660065244
+  },
+  {
+   "token": "0x35e736bcaa41848d4e6d47dc589206259af01c2c",
+   "launchBlock": 133314970,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 29,
+   "eth120": 0.01904018301664852,
+   "eth600": 0.010989155108630992
+  },
+  {
+   "token": "0xac352de9d59231dd470e486b8526fa1214dcb3e5",
+   "launchBlock": 133315574,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 1,
+   "eth120": 0.00768,
+   "eth600": 0.00768
+  },
+  {
+   "token": "0x492c7a05461a987b1ceb1a44f1b5e7d6d28daa73",
+   "launchBlock": 133316934,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.044359188540088246,
+   "eth600": 0.001406796806688249
+  },
+  {
+   "token": "0x5130641753da268667df1499ab33af7617cc5a4b",
+   "launchBlock": 133316967,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 32,
+   "eth120": 0.02145569338920613,
+   "eth600": 0.009189836530229912
+  },
+  {
+   "token": "0x22270dde59fac0cebd76a537d227e683e72a99a7",
+   "launchBlock": 133318510,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 23,
+   "eth120": 0.09000216035822949,
+   "eth600": 0.005268044200917721
+  },
+  {
+   "token": "0xfcc36bf5cbd735367636a57a25117b7cb9dcb847",
+   "launchBlock": 133319490,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 28,
+   "eth120": 0.010055237229788868,
+   "eth600": 0.009253403326687133
+  },
+  {
+   "token": "0xd13a0a0d7261cdf446ffe755f529e51f69e7db32",
+   "launchBlock": 133320750,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 34,
+   "eth120": 0.3201133682913681,
+   "eth600": 0.009794641796604468
+  },
+  {
+   "token": "0x530d529540e81ad52f94f96c71394595a1ceba96",
+   "launchBlock": 133321299,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.001549092521675528,
+   "eth600": 0.001189058338938621
+  },
+  {
+   "token": "0xcf6b71efb27209160861274d33c0a26b02ba68f8",
+   "launchBlock": 133323663,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 21,
+   "eth120": 0.015221647056343471,
+   "eth600": 0.006891381336137918
+  },
+  {
+   "token": "0xcedbeb691cdfebeceac063441152d9d44154c124",
+   "launchBlock": 133326885,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 40,
+   "eth120": 0.012454788172295264,
+   "eth600": 0.007075602087946707
+  },
+  {
+   "token": "0x75df898b6569c8c7e311a399db74cb2d37c81a6c",
+   "launchBlock": 133327812,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 23,
+   "eth120": 0.024829851968301075,
+   "eth600": 0.024829851968301075
+  },
+  {
+   "token": "0xf3110e0e201854f2156ab497b6bd7040ba99d57c",
+   "launchBlock": 133329928,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 24,
+   "eth120": 0.025159063734635376,
+   "eth600": 0.025159063734635376
+  },
+  {
+   "token": "0x9bf19b0ceed2ed8dff1c655e0b12f102b3cc4be1",
+   "launchBlock": 133329990,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 71,
+   "eth120": 0.661946783389446,
+   "eth600": 0.022350359512430664
+  },
+  {
+   "token": "0x93c9a0acf995610515190795a55e678760e9b646",
+   "launchBlock": 133333315,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 77,
+   "eth120": 0.32172329981374803,
+   "eth600": 0.010004365309382436
+  },
+  {
+   "token": "0x85337df1c0a4e361ff31fffc847751140e1a7bf5",
+   "launchBlock": 133337135,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.002108708022860964,
+   "eth600": 0.002108708022860964
+  },
+  {
+   "token": "0x032c9dcec05191b96f4cccca89473b69d9b460f9",
+   "launchBlock": 133338166,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 24,
+   "eth120": 0.031445866737610385,
+   "eth600": 0.02851311401938304
+  },
+  {
+   "token": "0x43c58ca7495b3ccb9dbbfedf35bc3f8f3cb4f81c",
+   "launchBlock": 133350466,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 4,
+   "eth120": 0.010889973692702505,
+   "eth600": 0.000435598947708101
+  },
+  {
+   "token": "0xbffbf4f41c31ad516005e8a6d9a49a48a870cde0",
+   "launchBlock": 133351002,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 21,
+   "eth120": 0.02747409280467214,
+   "eth600": 0.02747409280467214
+  },
+  {
+   "token": "0x52bf022ae677802f1e36940dba6c736c76d235e8",
+   "launchBlock": 133351556,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 1,
+   "eth120": 0.03395,
+   "eth600": 0.03395
+  },
+  {
+   "token": "0xc97f58f358e0c7134ce5c0ace5a49f38bda8ac66",
+   "launchBlock": 133353110,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 20,
+   "eth120": 0.026365816395584912,
+   "eth600": 0.026365816395584912
+  },
+  {
+   "token": "0x54fd9d0833779f575a3163d591763e302ece5942",
+   "launchBlock": 133354490,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 40,
+   "eth120": 0.3631119031098741,
+   "eth600": 0.006543362140691952
+  },
+  {
+   "token": "0x94b3ce254dd195cd5c8466c72142b3607d8c2f0f",
+   "launchBlock": 133355078,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.0097,
+   "eth600": 0.000290999999999999
+  },
+  {
+   "token": "0xdd5e440c75ab9ca851432fd4a2b7be133333d2db",
+   "launchBlock": 133357676,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 44,
+   "eth120": 0.4589344709632301,
+   "eth600": 0.007346675551360685
+  },
+  {
+   "token": "0x2ca4bfb49a530a44e3923dc8505f8e395b09c529",
+   "launchBlock": 133359664,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 39,
+   "eth120": 0.4246711489396743,
+   "eth600": 0.007013912244677956
+  },
+  {
+   "token": "0x1a6c04e4b1b956b17de92bde1dc5f0b24d964bae",
+   "launchBlock": 133361104,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.00768,
+   "eth600": 0.000307199999999999
+  },
+  {
+   "token": "0x08d95d93311ea2536484a9e02ae87beced71ce04",
+   "launchBlock": 133365991,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 12,
+   "eth120": 0.006273383588613107,
+   "eth600": 0.001561730370947531
+  },
+  {
+   "token": "0xe9bda915741c3db045d520d447b280976d6277c3",
+   "launchBlock": 133366693,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 56,
+   "eth120": 0.45633236526925375,
+   "eth600": 0.008081361536169972
+  },
+  {
+   "token": "0xda23347c4b0ae69a2340381bf4c2d0565e6a3f7c",
+   "launchBlock": 133368732,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 1,
+   "eth120": 0.01552,
+   "eth600": 0.01552
+  },
+  {
+   "token": "0x5b8cd8d8dd696031cd3411c0799a89d3d7f720da",
+   "launchBlock": 133368910,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 14,
+   "eth120": 0.005185811432616146,
+   "eth600": 0.005185811432616146
+  },
+  {
+   "token": "0x2dbdd62b4be0d992e80a987c0aaa03a8dde097a0",
+   "launchBlock": 133370703,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.0291,
+   "eth600": 0.000872999999999999
+  },
+  {
+   "token": "0x4276b7f980646f9b8749c65779ee8dbda8e666a3",
+   "launchBlock": 133371943,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 12,
+   "eth120": 0.002864313159306513,
+   "eth600": 0.002341971883702047
+  },
+  {
+   "token": "0xa9041c2ec0736cafbe94bafc6ce138105ce8abad",
+   "launchBlock": 133375148,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 1,
+   "eth120": 0.00768,
+   "eth600": 0.00768
+  },
+  {
+   "token": "0x9f83b823d24a5dbaec0d281ce2aa38c8dccebd24",
+   "launchBlock": 133376012,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 3,
+   "eth120": 0.001956438,
+   "eth600": 0.001956438
+  },
+  {
+   "token": "0x2b52bc7739e3d8d801ad5fef821a001f04334ad6",
+   "launchBlock": 133384916,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 14,
+   "eth120": 0.02121002496771954,
+   "eth600": 0.02121002496771954
+  },
+  {
+   "token": "0x94e069fe34eb2b578cea266ce501f523d13e50cd",
+   "launchBlock": 133388866,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 42,
+   "eth120": 0.4523687862203749,
+   "eth600": 0.007269094465248525
+  },
+  {
+   "token": "0x0258da6e98547bc41b1223fefc9626c21e8849e1",
+   "launchBlock": 133393485,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 22,
+   "eth120": 0.0454018035279326,
+   "eth600": 0.01968562407259137
+  },
+  {
+   "token": "0x545d5104ea02872fecda6e9dc5c04ea4f4c29b74",
+   "launchBlock": 133394747,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 1,
+   "eth120": 0.08694,
+   "eth600": 0.08694
+  },
+  {
+   "token": "0x5d5d9517245e5afa5a99d46539b2ec9c3422dda9",
+   "launchBlock": 133394767,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.001536196829818654,
+   "eth600": 0.001536196829818654
+  },
+  {
+   "token": "0x679f6a12c9ce8cebe6623da80b448e3ff5ab2ec1",
+   "launchBlock": 133394994,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 34,
+   "eth120": 0.48558910630919266,
+   "eth600": 0.02358093936286081
+  },
+  {
+   "token": "0x8c4249f3e5d3566193c9d054da2851e6ed58acac",
+   "launchBlock": 133396153,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 4,
+   "eth120": 0.000028605988775402,
+   "eth600": 0.000028605988775402
+  },
+  {
+   "token": "0x4c00a20bc6c038d12bb36d4951a239468ced7476",
+   "launchBlock": 133397353,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 14,
+   "eth120": 0.012828621859971415,
+   "eth600": 0.012703554680481228
+  },
+  {
+   "token": "0x6cc05b660b1899a8c5a0054a67e0b45813d8c276",
+   "launchBlock": 133398725,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 65,
+   "eth120": 0.7031063843475844,
+   "eth600": 0.047338612722078746
+  },
+  {
+   "token": "0x098508422dc76c84fee7a7ec5b7cbfd880a27026",
+   "launchBlock": 133400287,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 14,
+   "eth120": 0.004997940842543398,
+   "eth600": 0.004997940842543398
+  },
+  {
+   "token": "0x2f8b1e897d55fc6905becaca28c89edc49cd2d6e",
+   "launchBlock": 133402023,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 118,
+   "eth120": 0.8394285457792767,
+   "eth600": 1.2768177245652372
+  },
+  {
+   "token": "0x79ae98b3becc3f08a5e0938f1aff3c9054b644ba",
+   "launchBlock": 133402493,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 8,
+   "eth120": 0.039059440845286224,
+   "eth600": 0.002522013882000002
+  },
+  {
+   "token": "0x15d6131c6236ed1c7379db96bd7f5fe40a2f4791",
+   "launchBlock": 133403248,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 4,
+   "eth120": 0.000013711488250653,
+   "eth600": 0.000013711488250653
+  },
+  {
+   "token": "0x53e4e4f7f0201da9ec40cd1ce3f5f9bc2a128a45",
+   "launchBlock": 133415082,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.03824294477323325,
+   "eth600": 0.03824294477323325
+  },
+  {
+   "token": "0x11d6f5c648cf7b0d9c29c9d6544f6bdee2ee2cee",
+   "launchBlock": 133416060,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 39,
+   "eth120": 0.37547365110899883,
+   "eth600": 0.00677733151381152
+  },
+  {
+   "token": "0xdc88ff6c03d124c5cbef20469909ef1ecc3bef70",
+   "launchBlock": 133419832,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 114,
+   "eth120": 0.8521037638685811,
+   "eth600": 1.3243088387582154
+  },
+  {
+   "token": "0xffba891bc0a94085a2ac1313df4afd7c19a59840",
+   "launchBlock": 133419919,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 66,
+   "eth120": 0.449802433300501,
+   "eth600": 0.7226845900718407
+  },
+  {
+   "token": "0x01b58970252d5e2cb3a41af264cf918a0afe5a8c",
+   "launchBlock": 133420751,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 18,
+   "eth120": 0.00766430375456487,
+   "eth600": 0.007704314707566659
+  },
+  {
+   "token": "0x78045fa78807551b39fc01d0090c80e40959449f",
+   "launchBlock": 133421028,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.000307199999999999,
+   "eth600": 0.000307199999999999
+  },
+  {
+   "token": "0x27110a8acf4a7fbfd2324465e4d64cf0bb4bfc84",
+   "launchBlock": 133424054,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 5,
+   "eth120": 0.04214476483629656,
+   "eth600": 0.01551230861632384
+  },
+  {
+   "token": "0xe657a43ace6a68456b327f269035cdd5ca053903",
+   "launchBlock": 133429074,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 122,
+   "eth120": 0.6109679412559741,
+   "eth600": 1.6846001550262106
+  },
+  {
+   "token": "0xa75520a9b8290e665d956dfe07161043cb543824",
+   "launchBlock": 133429348,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 10,
+   "eth120": 0.001068956047184914,
+   "eth600": 0.001068956047184914
+  },
+  {
+   "token": "0x2b06e79766814817924e7ab7b7c3630b619a29db",
+   "launchBlock": 133430305,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.01728,
+   "eth600": 0.000691199999999999
+  },
+  {
+   "token": "0x21c571207fbd83c275e9fa6cb5dab8b1d86ed9a4",
+   "launchBlock": 133432566,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 24,
+   "eth120": 0.007492297041207523,
+   "eth600": 0.004717044958681326
+  },
+  {
+   "token": "0xc9607553b1bf378e1752af46270ff6f5607c34ed",
+   "launchBlock": 133438421,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.02037,
+   "eth600": 0.000611099999999999
+  },
+  {
+   "token": "0xe84dd3ec4764dd9d60894a738c19d5b78d568350",
+   "launchBlock": 133452456,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 34,
+   "eth120": 0.2846219362635518,
+   "eth600": 0.01847158308096406
+  },
+  {
+   "token": "0x1b7121b881d82e64b5a483c3d942d0b8914a331b",
+   "launchBlock": 133456303,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 29,
+   "eth120": 0.00821334138852462,
+   "eth600": 0.00821334138852462
+  },
+  {
+   "token": "0x2bf76c5aaaaf06892a46e4d2ee30d769e88f0bf7",
+   "launchBlock": 133459901,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 87,
+   "eth120": 0.6947639225762147,
+   "eth600": 0.3215899372748815
+  },
+  {
+   "token": "0x886762012e4c026fe43c1bb3586e603f39ed17ed",
+   "launchBlock": 133468644,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 33,
+   "eth120": 0.24562594481095215,
+   "eth600": 0.005681559675759445
+  },
+  {
+   "token": "0xb1c226162020a127e3e432ac072aae3e194843b9",
+   "launchBlock": 133473125,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 7,
+   "eth120": 0.001220732559762702,
+   "eth600": 0.00136465465079422
+  },
+  {
+   "token": "0xf9d2ca5c138b38d36bd1215fd70242426f4a182d",
+   "launchBlock": 133485920,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.849321,
+   "eth600": 0.05603483432275152
+  },
+  {
+   "token": "0x96d16e115b6308d010f8a5f3255ebebfa946d418",
+   "launchBlock": 133490209,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 8,
+   "eth120": 0.001155064366012355,
+   "eth600": 0.001155064366012355
+  },
+  {
+   "token": "0x86fbf95f79c6f18f2747d1a4a182a7c0bba3c189",
+   "launchBlock": 133493918,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 64,
+   "eth120": 0.23804318666232852,
+   "eth600": 0.7014601406134262
+  },
+  {
+   "token": "0x4eafbb754bac2961e429bdd3cd442e3e44354a66",
+   "launchBlock": 133504048,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 28,
+   "eth120": 0.007112185386704291,
+   "eth600": 0.004829359148384734
+  },
+  {
+   "token": "0xbab914d696bcb7745f320d9889cdd3c86942017f",
+   "launchBlock": 133524858,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.001192310272225189,
+   "eth600": 0.001192310272225189
+  },
+  {
+   "token": "0x6842a23be47a661cf2aad7134ed974213632e0c9",
+   "launchBlock": 133529037,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 10,
+   "eth120": 0.001145142848057961,
+   "eth600": 0.001145142848057961
+  },
+  {
+   "token": "0x76609156b0727cfc6a04f900e73c8ae9b452bbf7",
+   "launchBlock": 133530104,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 3,
+   "eth120": 0.021873007983,
+   "eth600": 0.02162705437983
+  },
+  {
+   "token": "0x8107d61022554fc1e236a9434f151e097f1961ee",
+   "launchBlock": 133530621,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 3,
+   "eth120": 0.0024244704,
+   "eth600": 0.0024244704
+  },
+  {
+   "token": "0x904349051f880c5ac6f6e2cb448e9a928e9d3f84",
+   "launchBlock": 133539624,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.002341522167693113,
+   "eth600": 0.002341522167693113
+  },
+  {
+   "token": "0xd7f5540c5c34a3ecc2e69661469ddbcdee356f61",
+   "launchBlock": 133550894,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 42,
+   "eth120": 0.65967290151576,
+   "eth600": 0.013221872487165253
+  },
+  {
+   "token": "0xad8f91bf3d63d3aa21ab56529f7a9666445c43c6",
+   "launchBlock": 133553221,
    "sweptBlock": null,
    "secondsToSweep": null,
    "trades600": 2,
@@ -1997,311 +1358,1148 @@
    "eth600": 0.000232799999999999
   },
   {
-   "token": "0xceaef40f73ca2e575bfd9677a5a0373fe0dea5a1",
-   "launchBlock": 133125566,
+   "token": "0x4864ffd7544ba7c7e4052766ea552be772bb9639",
+   "launchBlock": 133569989,
    "sweptBlock": null,
    "secondsToSweep": null,
-   "trades600": 186,
-   "eth120": 0.7274688183541985,
-   "eth600": 1.25791029654727
+   "trades600": 13,
+   "eth120": 0.06534,
+   "eth600": 0.03134574853564253
   },
   {
-   "token": "0x27b458955d035b0584e3b151403b44b0735340b8",
-   "launchBlock": 133126164,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 3,
-   "eth120": 0.00883008,
-   "eth600": 0.00883008
-  },
-  {
-   "token": "0x1628d9b8b818d69cc52e8fe0fa662a13cb8ee4ee",
-   "launchBlock": 133130174,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.051958762886597946,
-   "eth600": 0.001558762886597938
-  },
-  {
-   "token": "0x9582bb279fc0baf78885f3625af7d996dd812038",
-   "launchBlock": 133133628,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 7,
-   "eth120": 0.09935744663307894,
-   "eth600": 0.00863645898279878
-  },
-  {
-   "token": "0x587868d8580d6ec4a4f785d0f37fdeb1ad762517",
-   "launchBlock": 133135794,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.014624517503216892,
-   "eth600": 0.000668444999999999
-  },
-  {
-   "token": "0x2c7cfb3eb2b7e4f1f6471221fe5c1d0607b29b6f",
-   "launchBlock": 133143025,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.04121473825740685,
-   "eth600": 0.001236442147722209
-  },
-  {
-   "token": "0xef42e7c6f031801115299ca3ce1af0fbf0acdf13",
-   "launchBlock": 133143180,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.03428571428571429,
-   "eth600": 0.001371428571428571
-  },
-  {
-   "token": "0xa8814bee962c3053d5e9c363b4eba5939dd009fe",
-   "launchBlock": 133151447,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 18,
-   "eth120": 0.007057088866254392,
-   "eth600": 0.007057088866254392
-  },
-  {
-   "token": "0xaf86a7746bd4fac44ff39afad6d2e3e40e3de9b2",
-   "launchBlock": 133154204,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.00776,
-   "eth600": 0.000232800000000004
-  },
-  {
-   "token": "0x3882a9d9b040f1c348d7a6e9ad41de7b5e1251c2",
-   "launchBlock": 133154380,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.00873,
-   "eth600": 0.000261899999999999
-  },
-  {
-   "token": "0xea3f2871ac18241352bdf722f9d178768abba830",
-   "launchBlock": 133155328,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 1,
-   "eth120": 0.03428571428571429,
-   "eth600": 0.03428571428571429
-  },
-  {
-   "token": "0x06dd0778ebeb7edbfd3d4616efb73a2aff13838e",
-   "launchBlock": 133156522,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 12,
-   "eth120": 0.005132767215926612,
-   "eth600": 0.005132767215926612
-  },
-  {
-   "token": "0xbbb09665860548a62a3abc0c85a779e03c4fb607",
-   "launchBlock": 133157007,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 10,
-   "eth120": 0.1461877772904786,
-   "eth600": 0.004401984604124329
-  },
-  {
-   "token": "0xcc591eab60c5bbb1f733f10053c5729e0301cfc5",
-   "launchBlock": 133158635,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 141,
-   "eth120": 0.6550320396229447,
-   "eth600": 0.2539940218995214
-  },
-  {
-   "token": "0xd348d9ce734a9fea026248b1272b4f8638f63bc3",
-   "launchBlock": 133160205,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 60,
-   "eth120": 0.15636437668347467,
-   "eth600": 0.06260230460452987
-  },
-  {
-   "token": "0xcd999f2e8c211ec5136c0f0fa1e3b6d6bb929013",
-   "launchBlock": 133160404,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 11,
-   "eth120": 0.005677884779680803,
-   "eth600": 0.005677884779680803
-  },
-  {
-   "token": "0x2869936ce2bf16fcf499feffe505145c7c8e4525",
-   "launchBlock": 133161234,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 11,
-   "eth120": 0.012514023054260469,
-   "eth600": 0.012051975769678444
-  },
-  {
-   "token": "0x00216671d59bb3dbbe990695200e7867b1075145",
-   "launchBlock": 133161290,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.008085923683,
-   "eth600": 0.000161718473659999
-  },
-  {
-   "token": "0xc179d32f27018a7bd6d85ed4b148b19f78ed77b3",
-   "launchBlock": 133161464,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 12,
-   "eth120": 0.04017002944340229,
-   "eth600": 0.001186815788868043
-  },
-  {
-   "token": "0x2cc7e2761a96befdc40c2f50d7b0e989c78ed9fe",
-   "launchBlock": 133162341,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 11,
-   "eth120": 0.012613415305057147,
-   "eth600": 0.012052727175328888
-  },
-  {
-   "token": "0x7c9f71d24d8f725b12ab354186bfb4a627bf6343",
-   "launchBlock": 133162961,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 24,
-   "eth120": 0.03960516405573885,
-   "eth600": 0.014456217599999996
-  },
-  {
-   "token": "0x1d763c4fd6ae5323431c714a0b38e040a060ae37",
-   "launchBlock": 133163102,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 60,
-   "eth120": 0.20837356213247393,
-   "eth600": 0.5514860634764461
-  },
-  {
-   "token": "0xc40485fee113c50892b850c1bdd1b7cc6c09cd92",
-   "launchBlock": 133163160,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 15,
-   "eth120": 0.01959109,
-   "eth600": 0.005188529999999994
-  },
-  {
-   "token": "0xfe8cb7c9ea01d561a74fc0b0193183588d9b933a",
-   "launchBlock": 133164052,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 38,
-   "eth120": 0.46980041298367786,
-   "eth600": 0.010139391153823556
-  },
-  {
-   "token": "0xf165161bc2d8558a68a748c740f8b1749d3122ee",
-   "launchBlock": 133165157,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 12,
-   "eth120": 0.005137481105784378,
-   "eth600": 0.005137481105784378
-  },
-  {
-   "token": "0xe8706a4f519e49b44cc6e9058308e986fab6bbb0",
-   "launchBlock": 133167308,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.00873,
-   "eth600": 0.000261899999999999
-  },
-  {
-   "token": "0x517ff8a7601ebd36c871307c43604b14fa162522",
-   "launchBlock": 133168147,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 10,
-   "eth120": 0.14459923268494018,
-   "eth600": 0.005455766180548204
-  },
-  {
-   "token": "0x1530a89a14c85c6729715a87a556e5470cc58019",
-   "launchBlock": 133169065,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.001188426162052323,
-   "eth600": 0.000430830784861568
-  },
-  {
-   "token": "0x0f766aee384a8fc3dd09369908e5c2fd17eeb718",
-   "launchBlock": 133169137,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 2,
-   "eth120": 0.01164,
-   "eth600": 0.000349200000000002
-  },
-  {
-   "token": "0xfc62b4a0bd18eec19e95f494f0f182a0dba1fea0",
-   "launchBlock": 133171017,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 48,
-   "eth120": 0.35894267381746225,
-   "eth600": 0.042248110806610235
-  },
-  {
-   "token": "0x716dfdace6915cac5a917863aa24aa9746369016",
-   "launchBlock": 133172946,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 6,
-   "eth120": 0.000610184897907308,
-   "eth600": 0.000610184897907308
-  },
-  {
-   "token": "0xd1e00018310c01f0d022e368a2ee5552c31f94ca",
-   "launchBlock": 133173254,
-   "sweptBlock": null,
-   "secondsToSweep": null,
-   "trades600": 4,
-   "eth120": 0.016585628127349716,
-   "eth600": 0.000497568843820492
-  },
-  {
-   "token": "0x3c67e599f1f1a83dc426291c4faf29aa73fd55cb",
-   "launchBlock": 133175970,
+   "token": "0x8f9e400a9498eab8367a27b81ecf551ab16573d8",
+   "launchBlock": 133571728,
    "sweptBlock": null,
    "secondsToSweep": null,
    "trades600": 32,
-   "eth120": 0.14264993909767906,
-   "eth600": 0.14264993909767906
+   "eth120": 0.037599629184491605,
+   "eth600": 0.006771822720814102
   },
   {
-   "token": "0xa22e1b7215e92404609455fcc9011d497e1473c8",
-   "launchBlock": 133175982,
+   "token": "0x0d18c0c8cfaf0947e92e48af08c19328adbc9c79",
+   "launchBlock": 133573697,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 153,
+   "eth120": 0.8904961735344258,
+   "eth600": 1.2705976526046157
+  },
+  {
+   "token": "0xa58b6c9a20422e6d2789ba5342ec043d0802e45d",
+   "launchBlock": 133574796,
    "sweptBlock": null,
    "secondsToSweep": null,
    "trades600": 5,
-   "eth120": 0.055872,
-   "eth600": 0.01861236
+   "eth120": 0.0660023241103005,
+   "eth600": 0.11240528324110301
+  },
+  {
+   "token": "0xba4c624dcbd8743d3801819cf26d79df6fc48ce6",
+   "launchBlock": 133589615,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.03428571428571429,
+   "eth600": 0.001028571428571428
+  },
+  {
+   "token": "0x44cac9eedae5028a8eeaf77835ccc3885cf4fad6",
+   "launchBlock": 133595341,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 7,
+   "eth120": 0.033130349999999996,
+   "eth600": 0.033130349999999996
+  },
+  {
+   "token": "0x5cd8d59f75119a9f75f9da868840a7e0e8c23d75",
+   "launchBlock": 133599861,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 81,
+   "eth120": 0.5579053539946588,
+   "eth600": 0.9845959586714361
+  },
+  {
+   "token": "0x8f786fdf543701cdd66b9f22960f07827e7c0bc0",
+   "launchBlock": 133601590,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 1,
+   "eth120": 1e-18,
+   "eth600": 1e-18
+  },
+  {
+   "token": "0xa9a18c16cdfa0410ca6977c5c1593d9538cbf2ae",
+   "launchBlock": 133603318,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 77,
+   "eth120": 0.6597623219266626,
+   "eth600": 0.020013909304079796
+  },
+  {
+   "token": "0x802aeee1f91c09bc8cf846a1873cc0db071d17a0",
+   "launchBlock": 133614914,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.011931,
+   "eth600": 0.000357930000000003
+  },
+  {
+   "token": "0x49f6714b2db76cc56942692730e35f623d55a828",
+   "launchBlock": 133615580,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 53,
+   "eth120": 0.21042482231774756,
+   "eth600": 0.007708082217782961
+  },
+  {
+   "token": "0x777f0ec7d63f2539fe7d88359a0de37b29b08801",
+   "launchBlock": 133620294,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.012606605,
+   "eth600": 0.000398466300000001
+  },
+  {
+   "token": "0xc29c9aecb2fa9dd60ed8576998a25539d07de47b",
+   "launchBlock": 133648241,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 3,
+   "eth120": 0.0772,
+   "eth600": 0.08707478100961198
+  },
+  {
+   "token": "0x508927411e1ef80148b8662fc9ac6eb2d38917c9",
+   "launchBlock": 133655528,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.0396,
+   "eth600": 0.1397487488383768
+  },
+  {
+   "token": "0xfa2297cd1d99f3c36f89d28d79c0e5851fdcb53c",
+   "launchBlock": 133664045,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 22,
+   "eth120": 0.027564920758263688,
+   "eth600": 0.027564920758263688
+  },
+  {
+   "token": "0x53da7b0dff3d1bca7382a0e89fe7e06137bc5645",
+   "launchBlock": 133668843,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 50,
+   "eth120": 0.4205054474105323,
+   "eth600": 0.008864391866012563
+  },
+  {
+   "token": "0x2d1b401a1fe006db503fbf50dadccd9b286eb6a3",
+   "launchBlock": 133672774,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 10,
+   "eth120": 0.0396,
+   "eth600": 0.10030323006288981
+  },
+  {
+   "token": "0xb2df280cdf5f96cb581377235c0135e7c40c261b",
+   "launchBlock": 133681727,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 3,
+   "eth120": 0.0396,
+   "eth600": 0.08681409
+  },
+  {
+   "token": "0x1c35d58d6240f044d1fc5061b1d043cd204a69eb",
+   "launchBlock": 133687498,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 3,
+   "eth120": 0.00776,
+   "eth600": 0.000323297664798109
+  },
+  {
+   "token": "0xbf42e07b74a0acba04e5564c45dd288f5364904d",
+   "launchBlock": 133711050,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 22,
+   "eth120": 0.029538821337002488,
+   "eth600": 0.004074879180357482
+  },
+  {
+   "token": "0x18ada47c9e0000c87c86362da71dca58485fd5aa",
+   "launchBlock": 133711707,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.00768,
+   "eth600": 0.000307199999999999
+  },
+  {
+   "token": "0x330257a7e7e6db659cd931e0e81c25ecc9d29ea3",
+   "launchBlock": 133711758,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.0495,
+   "eth600": 0.10065825
+  },
+  {
+   "token": "0x25f195eb5b568ae517608c02440cbf6ab94e76a8",
+   "launchBlock": 133713113,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 25,
+   "eth120": 0.046602464747923046,
+   "eth600": 0.046602464747923046
+  },
+  {
+   "token": "0x6958b2413c8e7985a09af567f6de73ec6ce772c1",
+   "launchBlock": 133714905,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 22,
+   "eth120": 0.027094713429927662,
+   "eth600": 0.027094713429927662
+  },
+  {
+   "token": "0xc6300b1564485cc0683da6e856b7f54cf3a5625a",
+   "launchBlock": 133719916,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 19,
+   "eth120": 0.027155299323158234,
+   "eth600": 0.027155299323158234
+  },
+  {
+   "token": "0x916ca995ed75a47d7f47c72082c9ad16ed429806",
+   "launchBlock": 133721266,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 8,
+   "eth120": 0.020805430569340675,
+   "eth600": 0.020805430569340675
+  },
+  {
+   "token": "0x1ebc0fba8d0ba2e76f6c1436fda8954622ba8f46",
+   "launchBlock": 133723142,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 1,
+   "eth120": 0.00768,
+   "eth600": 0.00768
+  },
+  {
+   "token": "0x3ac5d8941eb392cd3304dab06f3e6957d38c405a",
+   "launchBlock": 133724959,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 30,
+   "eth120": 0.3245695996243263,
+   "eth600": 0.006966700219281219
+  },
+  {
+   "token": "0xafa581c1a63e3150b46cb41e734bdc70d42be58a",
+   "launchBlock": 133727118,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 19,
+   "eth120": 0.030442563245666937,
+   "eth600": 0.029048247303844508
+  },
+  {
+   "token": "0x962f20f44aeab0e23739441d85b43716a9fb0db7",
+   "launchBlock": 133735726,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 21,
+   "eth120": 0.026474009439690152,
+   "eth600": 0.026474009439690152
+  },
+  {
+   "token": "0x745cd9f51dc10c99b252acb8abdd15628fd8d6d4",
+   "launchBlock": 133737816,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 50,
+   "eth120": 0.4681153365655505,
+   "eth600": 0.007849772559597831
+  },
+  {
+   "token": "0x58db5664b23abea66c00b8a4c3a147a5fa883f4c",
+   "launchBlock": 133741847,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 49,
+   "eth120": 0.5591078599048426,
+   "eth600": 0.008823308379829998
+  },
+  {
+   "token": "0x661bcf04aa00060207ca6659fbef3a7d22cc985e",
+   "launchBlock": 133758722,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 33,
+   "eth120": 0.12143146413741096,
+   "eth600": 0.0674338182252352
+  },
+  {
+   "token": "0x454176cb5a777b1683ed707aa95c35c405c3f575",
+   "launchBlock": 133761818,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 87,
+   "eth120": 0.24187221924340477,
+   "eth600": 0.011719083634025714
+  },
+  {
+   "token": "0xa64dedcfdc9707151542113435397e6c08c54a70",
+   "launchBlock": 133782198,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 122,
+   "eth120": 0.3429098012735518,
+   "eth600": 1.746576277685098
+  },
+  {
+   "token": "0x3ab6767b6b1f99c501bcac459d9854497899e001",
+   "launchBlock": 133802864,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 40,
+   "eth120": 0.44252349345862607,
+   "eth600": 0.006796117428260336
+  },
+  {
+   "token": "0xcf068f028109052c2c07d77bc961f2b29a5c12f2",
+   "launchBlock": 133820397,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 1,
+   "eth120": 0.01673929,
+   "eth600": 0.01673929
+  },
+  {
+   "token": "0x7baca4f3467a2c060743617a2b4cc9f7ceee8d7f",
+   "launchBlock": 133821800,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 23,
+   "eth120": 0.014314836342762325,
+   "eth600": 0.007147120139970774
+  },
+  {
+   "token": "0x3f4a2c7604fe16b4eff044653a418d21196a5d25",
+   "launchBlock": 133824531,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 113,
+   "eth120": 0.9682250274560499,
+   "eth600": 1.2765899029426793
+  },
+  {
+   "token": "0xfacfbb51decae8f6f9c4d8d026b1532172d597ff",
+   "launchBlock": 133827055,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 65,
+   "eth120": 0.15203073406743353,
+   "eth600": 1.0488826496042443
+  },
+  {
+   "token": "0x72c61ca0bcdbafa72c4e35e90c63053e5bc15008",
+   "launchBlock": 133858250,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 186,
+   "eth120": 0.919726395730181,
+   "eth600": 1.5775798751044396
+  },
+  {
+   "token": "0x29f90277bd7133aa59595c34a58879d7a774a035",
+   "launchBlock": 133864426,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 12,
+   "eth120": 0.005112275155085781,
+   "eth600": 0.005112275155085781
+  },
+  {
+   "token": "0x7c4f10767ca50c9a32981177119145495a190a1f",
+   "launchBlock": 133864990,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 85,
+   "eth120": 0.5432561899221348,
+   "eth600": 0.541537257672315
+  },
+  {
+   "token": "0x4f185bb889a53b8414731af856feb761a7840ce2",
+   "launchBlock": 133865753,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 16,
+   "eth120": 0.022997712520893,
+   "eth600": 0.022997712520893
+  },
+  {
+   "token": "0x446540bb4646aea80badae594ce7af71b9ab25b6",
+   "launchBlock": 133868790,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 19,
+   "eth120": 0.05066640432774715,
+   "eth600": 0.006077600492750431
+  },
+  {
+   "token": "0xef5d8b693334da928d88235d681feb6873243688",
+   "launchBlock": 133869944,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 38,
+   "eth120": 0.009483061145690844,
+   "eth600": 0.006008551228028112
+  },
+  {
+   "token": "0xd0373686151e038de4e56f1623afca2296013296",
+   "launchBlock": 133872480,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 1,
+   "eth120": 0.0097,
+   "eth600": 0.0097
+  },
+  {
+   "token": "0x8cba7aa7a93627d57bed0649916ebfde4f08d0c1",
+   "launchBlock": 133873662,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 64,
+   "eth120": 0.29805208035662295,
+   "eth600": 0.13884580175482558
+  },
+  {
+   "token": "0xbc702a13911de160921cae509228a8f95feb797b",
+   "launchBlock": 133874357,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 65,
+   "eth120": 0.37421847854275514,
+   "eth600": 0.008620714236725759
+  },
+  {
+   "token": "0x754b525f50c6ff400a573ef6b1a13792cba73cee",
+   "launchBlock": 133878615,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 67,
+   "eth120": 0.537185677934505,
+   "eth600": 0.7869256430772698
+  },
+  {
+   "token": "0x3969427d7cd91d482aa44648f64435a445ab311d",
+   "launchBlock": 133884953,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 28,
+   "eth120": 0.014266415581468827,
+   "eth600": 0.007347768710810012
+  },
+  {
+   "token": "0xb92029d6b7da5065cf5fd43b9628901d6e9cf351",
+   "launchBlock": 133886338,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 27,
+   "eth120": 0.02860496715638181,
+   "eth600": 0.02860496715638181
+  },
+  {
+   "token": "0x76b82c423ded2c43b4012f50dcf0973be84e10cf",
+   "launchBlock": 133886997,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 30,
+   "eth120": 0.59903019,
+   "eth600": 0.006931108800000001
+  },
+  {
+   "token": "0xed89040f9f097c2a0af90df11ce9b4d7195f5683",
+   "launchBlock": 133887723,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 72,
+   "eth120": 0.7393908665631931,
+   "eth600": 0.9487732552813922
+  },
+  {
+   "token": "0xba2f18539e5b3774191d2c95b06db6be5f3242a6",
+   "launchBlock": 133894719,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 56,
+   "eth120": 0.23751906484860813,
+   "eth600": 0.11027035505202619
+  },
+  {
+   "token": "0x1d548a320ae940688fa052302bd8c3e83d3d2520",
+   "launchBlock": 133905625,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 19,
+   "eth120": 0.007059980236668185,
+   "eth600": 0.007059980236668185
+  },
+  {
+   "token": "0x4e340df3d18114d44257191741c28dc32de7710d",
+   "launchBlock": 133907884,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 112,
+   "eth120": 0.7906444908437704,
+   "eth600": 0.05150661169871656
+  },
+  {
+   "token": "0x7ba0e4fd932d71539fe725855985bb95d1f0aa84",
+   "launchBlock": 133909218,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 3,
+   "eth120": 0.028038782261673,
+   "eth600": 0.028038782261673
+  },
+  {
+   "token": "0x691aeeba56357ddf33b5bb65b30a1446fd188c3e",
+   "launchBlock": 133909854,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 72,
+   "eth120": 1.2590180416616459,
+   "eth600": 0.037770541249849354
+  },
+  {
+   "token": "0x508fb31d9659bcc1cf61cffbe6b44e40bbd03ddf",
+   "launchBlock": 133911069,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 5,
+   "eth120": 0.011737,
+   "eth600": 0.10815112
+  },
+  {
+   "token": "0x1452b1912ad158f252dab23056935086d6245237",
+   "launchBlock": 133911531,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 93,
+   "eth120": 0.7717129901780234,
+   "eth600": 0.039320883228614295
+  },
+  {
+   "token": "0xa523bed6864eddf0b00fe82f57a92e790fd80e5c",
+   "launchBlock": 133914144,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 12,
+   "eth120": 0.011650041449076212,
+   "eth600": 0.009158586315213981
+  },
+  {
+   "token": "0x7b388f399ab82129f5cbcd8632c83beb558985c9",
+   "launchBlock": 133915421,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 53,
+   "eth120": 0.07484664109057072,
+   "eth600": 0.641399608356708
+  },
+  {
+   "token": "0x60ab30843be1d348dd70c3b2ffa55fda646d4b25",
+   "launchBlock": 133917604,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 146,
+   "eth120": 0.3931900409278048,
+   "eth600": 1.7038763127676426
+  },
+  {
+   "token": "0x5c5b7b5e927d19c1ac179d17b5f195b32d3a9a02",
+   "launchBlock": 133924406,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 8,
+   "eth120": 0.001097069999999999,
+   "eth600": 0.001157185437042661
+  },
+  {
+   "token": "0x84ee0cc4c67c6b763d4442cf23ca2cfb17e9ae1b",
+   "launchBlock": 133926033,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 1,
+   "eth120": 0.03648,
+   "eth600": 0.03648
+  },
+  {
+   "token": "0xfaca5d38e7a4d3db4544ba1fe49dc7170ea6b5c7",
+   "launchBlock": 133927359,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 106,
+   "eth120": 1.5066057292658899,
+   "eth600": 0.02324416989164367
+  },
+  {
+   "token": "0xdd26e693fd2f9fe668cb74665a01b562bce86ac5",
+   "launchBlock": 133934179,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.034200160813,
+   "eth600": 0.000991804663576999
+  },
+  {
+   "token": "0x76a73041acd1de7898585990f079b89b3217b122",
+   "launchBlock": 133939912,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 109,
+   "eth120": 0.7803409325913956,
+   "eth600": 1.1903907727227387
+  },
+  {
+   "token": "0xb8d598d509a44461a880a02f7396d4860df1b27d",
+   "launchBlock": 133941382,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 7,
+   "eth120": 0.013984566533,
+   "eth600": 0.010239956485184084
+  },
+  {
+   "token": "0xd716832fbba1c2920eeda9a64f7196f6968e46be",
+   "launchBlock": 133942519,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 131,
+   "eth120": 0.9857579861752488,
+   "eth600": 0.9524791592553399
+  },
+  {
+   "token": "0x04716851b486a9f1969b14545449961e66687760",
+   "launchBlock": 133947012,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 30,
+   "eth120": 0.030802479146103724,
+   "eth600": 0.01681867557334647
+  },
+  {
+   "token": "0x5dc9d8b657f920b984827521950f56ed8b018629",
+   "launchBlock": 133947829,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 25,
+   "eth120": 0.29789098994479885,
+   "eth600": 0.027612586992134872
+  },
+  {
+   "token": "0xde42ee0c4503f3fb2064e6b94307551734a3027c",
+   "launchBlock": 133948415,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 29,
+   "eth120": 0.03117999940270732,
+   "eth600": 0.022509375309238487
+  },
+  {
+   "token": "0x40a8b22551662edb998ff0ec5271d0fe4e39a38f",
+   "launchBlock": 133948905,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 26,
+   "eth120": 0.02137214438534177,
+   "eth600": 0.02137214438534177
+  },
+  {
+   "token": "0x09ff8d88034123f2d2ff75f08ffa2f08db6eabb9",
+   "launchBlock": 133949575,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 85,
+   "eth120": 0.6266400785479322,
+   "eth600": 0.023803459349251543
+  },
+  {
+   "token": "0x166748bedb01544680139413373e85334c1f0f27",
+   "launchBlock": 133951279,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.001312766607989173,
+   "eth600": 0.001312766607989173
+  },
+  {
+   "token": "0xc2b714d351faf3e88f0de9e9a39a3983a0d29054",
+   "launchBlock": 133954187,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 82,
+   "eth120": 0.8247876937680847,
+   "eth600": 0.9997617773735296
+  },
+  {
+   "token": "0xb518293f5e57b0735425f3c851f6d4fbd2d775e8",
+   "launchBlock": 133957773,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 5,
+   "eth120": 0.054359032050500536,
+   "eth600": 0.054458820090500536
+  },
+  {
+   "token": "0x6bd10d2708f1206bea444dd81445ff2d676a5601",
+   "launchBlock": 133958883,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 59,
+   "eth120": 0.4541995726922432,
+   "eth600": 0.43970277294373783
+  },
+  {
+   "token": "0xbe2d45e43baad3c0e0e31756063ea801907ebc11",
+   "launchBlock": 133960221,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 7,
+   "eth120": 0.108857112243,
+   "eth600": 0.02013996823558007
+  },
+  {
+   "token": "0xc9b45b58a166d40d55ae941f4540489b433d8d02",
+   "launchBlock": 133960419,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 15,
+   "eth120": 0.06438005037402325,
+   "eth600": 0.021192320304024907
+  },
+  {
+   "token": "0x2a6d4e87cdb56deee160ab329852b7b0da35ba6c",
+   "launchBlock": 133968646,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 99,
+   "eth120": 1.001060859625373,
+   "eth600": 0.6185677220311503
+  },
+  {
+   "token": "0x214d9284eb21b7ea27d5d18812e2df7896eab05e",
+   "launchBlock": 133972243,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.052055762886597946,
+   "eth600": 0.052055762886597946
+  },
+  {
+   "token": "0xd78016bfc4b73938b35b2666eddcafadedef7523",
+   "launchBlock": 133975618,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 8,
+   "eth120": 0.004778156212564482,
+   "eth600": 0.001204691760042522
+  },
+  {
+   "token": "0xcd781cb85b1fd6a543c21dbecdeaf3ce19da94b1",
+   "launchBlock": 133978576,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 28,
+   "eth120": 0.28015635880548817,
+   "eth600": 0.07385701422486371
+  },
+  {
+   "token": "0xfe222a0586298307d04ba360d92ef07b9d187242",
+   "launchBlock": 133979529,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 79,
+   "eth120": 0.36650441614090246,
+   "eth600": 0.6939328113607582
+  },
+  {
+   "token": "0xa285c0e58d98683d156a359e3143986c77903612",
+   "launchBlock": 133986580,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.01746,
+   "eth600": 0.000523799999999999
+  },
+  {
+   "token": "0x97497121e47c0ced78846227bc6711977eddadfb",
+   "launchBlock": 133988278,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 10,
+   "eth120": 0.1297563724823373,
+   "eth600": 0.04399003557785224
+  },
+  {
+   "token": "0xa795ce4e8d3f4122ca47cc648a4f84c4c1554401",
+   "launchBlock": 133992493,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 7,
+   "eth120": 0.000074139662808879,
+   "eth600": 0.000025134656975208
+  },
+  {
+   "token": "0x85a21af15d5a50bce7a7e9d9c9f2418700f19b88",
+   "launchBlock": 133995456,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 128,
+   "eth120": 1.6497930452160698,
+   "eth600": 0.11111793411299996
+  },
+  {
+   "token": "0x991a78412eb4ebbecbfb1e26101320f2d85bdf3b",
+   "launchBlock": 133999747,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 30,
+   "eth120": 0.10980672526616178,
+   "eth600": 0.07679491565191561
+  },
+  {
+   "token": "0xacbeaef34aa343a5bb4eb5db8e25dcb49146b0dc",
+   "launchBlock": 134001726,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 8,
+   "eth120": 0.000057979804214061,
+   "eth600": 0.000057881809930478
+  },
+  {
+   "token": "0x1a2d9aafc29f1a379c768c5c118522cb33ef0057",
+   "launchBlock": 134002365,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 2,
+   "eth120": 0.01067,
+   "eth600": 0.000320099999999999
+  },
+  {
+   "token": "0x2c334bc0011024f0e0c848abd7e6985a68244738",
+   "launchBlock": 134004663,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 52,
+   "eth120": 0.4112942042189167,
+   "eth600": 0.036568544106789475
+  },
+  {
+   "token": "0x0c029de1eb622666140a7114117b743235f8058f",
+   "launchBlock": 134007723,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 15,
+   "eth120": 0.007470359370534212,
+   "eth600": 0.007470359370534212
+  },
+  {
+   "token": "0xb2fe88064c53f4f17ac9017f379be20de8813012",
+   "launchBlock": 134008889,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 12,
+   "eth120": 0.013255221967702837,
+   "eth600": 0.013255221967702837
+  },
+  {
+   "token": "0xe561c87366dd7c1b91ceb7953647820065e5552a",
+   "launchBlock": 134009778,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 10,
+   "eth120": 0.013248606796292275,
+   "eth600": 0.013248606796292275
+  },
+  {
+   "token": "0x5bcca60dcac11563ee23f9336400f17cc81fc8f9",
+   "launchBlock": 134011900,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 22,
+   "eth120": 0.03442769862648449,
+   "eth600": 0.006308765134933928
+  },
+  {
+   "token": "0x8a34ccb64e6f023571db2f4357832c7001af839d",
+   "launchBlock": 134013566,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 51,
+   "eth120": 0.4830383206382553,
+   "eth600": 0.04712627223692613
+  },
+  {
+   "token": "0xad3a3c2a9a5ee09d84b7b74292f948507dc9c9a2",
+   "launchBlock": 134015063,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 72,
+   "eth120": 0.5794714619487048,
+   "eth600": 0.017010735583203877
+  },
+  {
+   "token": "0x52182d80c860fbe0132f02292d51c89e28178ade",
+   "launchBlock": 134016352,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 24,
+   "eth120": 0.17701648214415577,
+   "eth600": 0.08108817452298851
+  },
+  {
+   "token": "0x62dba97f588e1925f0d8b2a6110c6fd5ce3aa9a5",
+   "launchBlock": 134016944,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 16,
+   "eth120": 0.14123805210223583,
+   "eth600": 0.026369710367391483
+  },
+  {
+   "token": "0x80ccb17cc642b40048083d74e18954bd4282b459",
+   "launchBlock": 134023202,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 14,
+   "eth120": 0.008512595685864563,
+   "eth600": 0.008512595685864563
+  },
+  {
+   "token": "0x394dbd3b24892b372755265cc3155f3e9d97f202",
+   "launchBlock": 134025422,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 14,
+   "eth120": 0.013852113015745128,
+   "eth600": 0.013226610866520704
+  },
+  {
+   "token": "0x08d67287548f72be19e35d3d9c9a949dacdf3c11",
+   "launchBlock": 134026618,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 48,
+   "eth120": 0.28103046369686424,
+   "eth600": 0.03671822969756058
+  },
+  {
+   "token": "0xfd1eb7d68ee1f9aa5264a94811142162e6da8c4c",
+   "launchBlock": 134027965,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 45,
+   "eth120": 0.3296025666627558,
+   "eth600": 0.01297101788930962
+  },
+  {
+   "token": "0x2e3304ef977b8691e195e6b75c206551f93d4c1a",
+   "launchBlock": 134028959,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 21,
+   "eth120": 0.12933058215981097,
+   "eth600": 0.1269278891142095
+  },
+  {
+   "token": "0xa347c370a9f06cc03ca017ee6dbcea574b77760e",
+   "launchBlock": 134033710,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 81,
+   "eth120": 0.7548220859410549,
+   "eth600": 1.1306662350178693
+  },
+  {
+   "token": "0x156cbf336b141c8510d8daf9f971fae4ee88ad27",
+   "launchBlock": 134033989,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 7,
+   "eth120": 0.000156084000179235,
+   "eth600": 0.000156084000179235
+  },
+  {
+   "token": "0xf7a4fdc55e613a9243ae6db7811d27e5158114bf",
+   "launchBlock": 134036434,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 13,
+   "eth120": 0.4484965846049457,
+   "eth600": 0.004865883456807436
+  },
+  {
+   "token": "0x7941ce1afa5549e32b1a463766c3a3ff5b095738",
+   "launchBlock": 134039431,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 12,
+   "eth120": 0.005131820545313572,
+   "eth600": 0.005131820545313572
+  },
+  {
+   "token": "0x39dcb5f856308e6cc14ba8679c39205bbc165ae9",
+   "launchBlock": 134040452,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 241,
+   "eth120": 0.7872216272029614,
+   "eth600": 0.04199268563045155
+  },
+  {
+   "token": "0x53c082e09e4b935d3811f10df0a34fdc4b0302de",
+   "launchBlock": 134047202,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 1,
+   "eth120": 0.003925653216087724,
+   "eth600": 0.003925653216087724
+  },
+  {
+   "token": "0x973fbe1b42259466084cfc1ba625fade5246cb4b",
+   "launchBlock": 134048163,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 10,
+   "eth120": 0.14323786545127865,
+   "eth600": 0.006471493180283556
+  },
+  {
+   "token": "0x4f78fe21873e0ad3d4ebd8d3616812f68456a3a4",
+   "launchBlock": 134051790,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 10,
+   "eth120": 0.004561695878351045,
+   "eth600": 0.004561695878351045
+  },
+  {
+   "token": "0x0213100dbbb96cccb7dd8147032b717f2c0e1114",
+   "launchBlock": 134052636,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 52,
+   "eth120": 0.5287421800688386,
+   "eth600": 0.017019357358098244
+  },
+  {
+   "token": "0x26d0605d165ec3411b6d888e2a372d1002715767",
+   "launchBlock": 134055040,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 7,
+   "eth120": 0.005966739532330029,
+   "eth600": 0.005966739532330029
+  },
+  {
+   "token": "0xd06dd26aad756a772d40b2d28689ee9b2602d0d2",
+   "launchBlock": 134055622,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 59,
+   "eth120": 0.6117348424183477,
+   "eth600": 0.20081658994728002
+  },
+  {
+   "token": "0x0c6433fa9e88b79b3069b024ea43327b0475dad9",
+   "launchBlock": 134056741,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 56,
+   "eth120": 0.3249367232512569,
+   "eth600": 0.2933051912516036
+  },
+  {
+   "token": "0x36f0a9c269aa1b7a39a363277f81b41a9e4da42b",
+   "launchBlock": 134057852,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 64,
+   "eth120": 0.2837209308054587,
+   "eth600": 0.037454005608938454
+  },
+  {
+   "token": "0xedaf23804262981ed1ff212095e45811a934beab",
+   "launchBlock": 134061879,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 29,
+   "eth120": 0.036009839177977294,
+   "eth600": 0.006967095285112258
+  },
+  {
+   "token": "0x6c0b66ce90b244e92e83a7df4db8193afde00d45",
+   "launchBlock": 134068217,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 6,
+   "eth120": 0.002532371719222376,
+   "eth600": 0.00103004375157667
+  },
+  {
+   "token": "0x28ea6e9f5dba3285046cf504abdda773c7645149",
+   "launchBlock": 134072298,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 128,
+   "eth120": 0.5953804613985514,
+   "eth600": 0.874749476561437
+  },
+  {
+   "token": "0x49841814c8d31547ea2aa45531d5825471344f5d",
+   "launchBlock": 134076518,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 62,
+   "eth120": 0.9027205170413167,
+   "eth600": 0.029570125371673674
+  },
+  {
+   "token": "0x9e83fea3d8489b24698ebb0ce6a5efe053f65b57",
+   "launchBlock": 134076757,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 5,
+   "eth120": 0.060599775,
+   "eth600": 0.04886299325
+  },
+  {
+   "token": "0xa39ce4b9cdfdf0b0d72e107cf18f6e910d1939aa",
+   "launchBlock": 134077548,
+   "sweptBlock": null,
+   "secondsToSweep": null,
+   "trades600": 132,
+   "eth120": 0.4643623276646716,
+   "eth600": 1.9221321456332425
   }
  ],
- "measuredAt": "2026-12-08T16:47:33.190Z"
+ "measuredAt": "2026-12-09T19:00:10.722Z"
 }
